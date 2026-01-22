@@ -24,3 +24,17 @@ models/
 *.onnx
 
 .env
+
+models/
+model*/
+results*/
+**/checkpoint*/
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
+
+# dataset/derived json 
+*_format.json
+*_subset.json
