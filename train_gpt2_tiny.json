@@ -1,0 +1,502 @@
+[
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: Where's Kate's hat? It's   _  .\\nA) on the chair\\nB) on the bed\\nC) under the chair\\nD) under the bed\\nCorrect Answer: B",
+    "category": "general",
+    "example_id": "middle1910.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: Which of the following is NOT true?\\nA) Princeton offers two undergraduate degrees.\\nB) An academic year lasts about nine months in Princeton University.\\nC) Undergraduates should spend their first two years in one of five colleges.\\nD) It's about an hour's train ride from Princeton University to the north of New York City.\\nCorrect Answer: D",
+    "category": "general",
+    "example_id": "high2533.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: According to the passage, which of the following is TRUE?\\nA) The writer's car is always breaking down.\\nB) Father works in a car repairing shop.\\nC) Repairing in a shop can save much money.\\nD) Father was good at mending his car.\\nCorrect Answer: D",
+    "category": "general",
+    "example_id": "high21447.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: The students were surprised for the first time because  _  .\\nA) the teacher seemed to know everything\\nB) the teacher caught them smiling\\nC) the teacher caught them talking\\nD) the teacher was not foolish\\nCorrect Answer: B",
+    "category": "general",
+    "example_id": "high1463.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about history.\\n\\nQuestion: What can we infer from the story?\\nA) The guard freed him in the prison.\\nB) The man smiled to please the guard.\\nC) The guard set the man free with permission.\\nD) The man was surprised to be set free.\\nCorrect Answer: D",
+    "category": "history",
+    "example_id": "high19186.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about literature.\\n\\nQuestion: According to the law what age of person can the store be allowed to sell cigarettes to?\\nA) Under 18.\\nB) More than 18.\\nC) 16.\\nD) More than 16.\\nCorrect Answer: B",
+    "category": "literature",
+    "example_id": "high3490.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about history.\\n\\nQuestion: When sound is turned into noise,   _  .\\nA) people grow worse and worse\\nB) it makes us forget all the past\\nC) people don't know what to do with everyday life\\nD) it will be a kind of pollution to people\\nCorrect Answer: D",
+    "category": "history",
+    "example_id": "high11594.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: What can be a suitable title for the text?\\nA) A Newly Invented Way of Shower\\nB) Showers on Wheels for the Homeless\\nC) The Health Problem of the Homeless\\nD) Lave Mae---a new name for old city buses\\nCorrect Answer: B",
+    "category": "general",
+    "example_id": "high10366.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: Why Dick's car stopped on his last lap? Because  _   .\\nA) he wanted to have a rest\\nB) he wanted to have a drink\\nC) there is something wrong with him\\nD) there is something wrong with his car.\\nCorrect Answer: D",
+    "category": "general",
+    "example_id": "middle7979.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: From this passage we can know the old woman is   _  .\\nA) optimistic\\nB) pessimistic\\nC) strange\\nD) mindless\\nCorrect Answer: A",
+    "category": "general",
+    "example_id": "high20774.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: In the morning Mary  _  .\\nA) writes English\\nB) reads English\\nC) draws\\nD) sings\\nCorrect Answer: B",
+    "category": "general",
+    "example_id": "middle3737.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about history.\\n\\nQuestion: A morning people will   _  .\\nA) get later but work better\\nB) work better early in the day.\\nC) only work in the morning\\nD) go to bed late every night.\\nCorrect Answer: B",
+    "category": "history",
+    "example_id": "high4444.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: When I am a boss,I will no longer have to search for this thing. This sentence means \"  _  \".\\nA) When I have power,I will have happiness\\nB) Being a boss is more important than feeling happy\\nC) When I become a boss,I will never search for happiness\\nD) Boss and this thing mean the same to boss and I\\nCorrect Answer: A",
+    "category": "general",
+    "example_id": "high18569.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about history.\\n\\nQuestion: In the opinion of Scott G ,   _  .\\nA) the merger will contribute to Microsoft\\nB) Yahoo and Microsoft are lacking in innovation\\nC) Google is getting short of management experience\\nD) the merger will allow Microsoft to overtake Google\\nCorrect Answer: B",
+    "category": "history",
+    "example_id": "high61.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about history.\\n\\nQuestion: According to Ramon Llamas, Apple always  _  .\\nA) tries to pleases its investors\\nB) does things as planned\\nC) ignores the fierce market competition\\nD) rushes to put new products to market\\nCorrect Answer: B",
+    "category": "history",
+    "example_id": "high4446.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: Which of the following is not right?\\nA) Grant found a box of old letters.\\nB) Grant didn't like old things very much.\\nC) Grant didn't burn the old letter.\\nD) The letter was written by a famous writer.\\nCorrect Answer: A",
+    "category": "general",
+    "example_id": "high12371.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: When the building split into two, the writer and his/her family  _  .\\nA) were still sleeping\\nB) were trapped on the sixth floor\\nC) were looking for a family member\\nD) were running from the seventh floor to the sixth floor\\nCorrect Answer: B",
+    "category": "general",
+    "example_id": "high8302.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about literature.\\n\\nQuestion: What is the best title of the passage?\\nA) First Barbie shop in Shanghai\\nB) Barbie's past and present\\nC) Barbie's 53rd birthday party\\nD) Barbie lost her magic\\nCorrect Answer: B",
+    "category": "literature",
+    "example_id": "middle6651.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about economics.\\n\\nQuestion: Where is J.A. Brillat-Savarin from?\\nA) America.\\nB) England.\\nC) France.\\nD) Australia.\\nCorrect Answer: C",
+    "category": "economics",
+    "example_id": "middle2849.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about literature.\\n\\nQuestion: This passage mainly deals with  _  .\\nA) the creativity of engineers\\nB) the power of editor-in-chief\\nC) engineering in general\\nD) a way of thinking\\nCorrect Answer: A",
+    "category": "literature",
+    "example_id": "high9271.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about science.\\n\\nQuestion: How many people did the experiment need in the video?\\nA) Three.\\nB) Four.\\nC) Six.\\nD) Seven.\\nCorrect Answer: D",
+    "category": "science",
+    "example_id": "middle5511.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about history.\\n\\nQuestion: The best title for the passage would be   _  .\\nA) The Night Before the Examination\\nB) Working Far into the Night\\nC) A Slow Student\\nD) Going Over My Lessons\\nCorrect Answer: A",
+    "category": "history",
+    "example_id": "high15.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: If you would like to work as a waiter at a hotel, you can call at\\nA) 85558366\\nB) 8556779\\nC) 8766588\\nD) 8633800\\nCorrect Answer: B",
+    "category": "general",
+    "example_id": "middle4151.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about literature.\\n\\nQuestion: What is true about the Center point?\\nA) It' s the tallest building in the world.\\nB) It's an old building.\\nC) You can see most of the city on it.\\nD) It' s 80-metre tall.\\nCorrect Answer: C",
+    "category": "literature",
+    "example_id": "middle2378.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about history.\\n\\nQuestion: The correct order of the following festivals should be   _  .\\nA) Christmas- Boxing Day- Advent\\nB) Boxing Day- Christmas- Advent\\nC) Christmas- Advent- Boxing Day\\nD) Advent- Christmas- Boxing Day\\nCorrect Answer: D",
+    "category": "history",
+    "example_id": "high8847.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about history.\\n\\nQuestion: What similar qualities did folk art and fine art probably have in the 17th century?\\nA) They were both simple creations.\\nB) The artists of both focused on family life.\\nC) The artists of both came from the lower class.\\nD) They were both gifted creations by trained artists.\\nCorrect Answer: A",
+    "category": "history",
+    "example_id": "high5137.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about history.\\n\\nQuestion: At the restaurant, the lady_.\\nA) received good service\\nB) had an expensive meal\\nC) told the waitress Joe's story\\nD) met another poor guest\\nCorrect Answer: A",
+    "category": "history",
+    "example_id": "high18785.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: Who helps to drive the bus after the driver gets off it?\\nA) A student.\\nB) A teacher.\\nC) A policeman.\\nD) A parent.\\nCorrect Answer: A",
+    "category": "general",
+    "example_id": "middle2335.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about history.\\n\\nQuestion: In Papousek's experiment babies make learned movements of the head in order to   _  .\\nA) be praised\\nB) please their parents\\nC) be rewarded with milk\\nD) have the lights turned on\\nCorrect Answer: D",
+    "category": "history",
+    "example_id": "high7794.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: What is especially considered as beauty by girls according to the passage?\\nA) Having black hair.\\nB) Having a slim body.\\nC) Having golden skin.\\nD) Having big bright eyes.\\nCorrect Answer: B",
+    "category": "general",
+    "example_id": "high11470.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about history.\\n\\nQuestion: The couple served the old man's food in wooden bowls to   _  .\\nA) show how sick they felt of the old man\\nB) make the old man's food more enjoyable\\nC) prevent the old man from breaking more dishes\\nD) encourage their son to make more wooden bowls\\nCorrect Answer: C",
+    "category": "history",
+    "example_id": "high24237.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about history.\\n\\nQuestion: In which did she start writing the book Walking onto the Edge of Life ?\\nA) 2005\\nB) 2006\\nC) 2007\\nD) 2008\\nCorrect Answer: A",
+    "category": "history",
+    "example_id": "high14733.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about literature.\\n\\nQuestion: What was the author's reaction when he was told to play a solo in the concert?\\nA) He was excited that he could hardly sleep.\\nB) He believed that he could play it wonderfully.\\nC) He couldn't believe the news was true.\\nD) He didn't believe he could make it.\\nCorrect Answer: D",
+    "category": "literature",
+    "example_id": "high13927.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: What happened to Patricia Blues on November 2, 2007?\\nA) She was seriously injured in a car crash.\\nB) She lost her daughter in a road accident.\\nC) She broke the traffic rules at a bus stop\\nD) Her vehicle was destroyed by a motorbike.\\nCorrect Answer: B",
+    "category": "general",
+    "example_id": "high14062.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: Which of the following can best describe Jolly Joe?\\nA) Dishonest and tricky.\\nB) Wealthy and kind.\\nC) Brave and hard-working.\\nD) Happy and humorous.\\nCorrect Answer: D",
+    "category": "general",
+    "example_id": "high14406.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: Which of the following is TRUE?\\nA) Chicken soup is good if you catch a cold.\\nB) Canned beans are cheaper than dried beans.\\nC) It's difficult to make French onion soup.\\nD) You cannot put meat in garden vegetable soup.\\nCorrect Answer: A",
+    "category": "general",
+    "example_id": "high19431.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about literature.\\n\\nQuestion: The writer wrote this story to tell us  _  .\\nA) anxiety attacks are not lasting if we have proper treatment\\nB) we shouldn't keep ourselves away from the outside world\\nC) we can change our lives if we give ourselves a chance\\nD) fathers are not supposed to abandon their small kids\\nCorrect Answer: C",
+    "category": "literature",
+    "example_id": "high5550.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about economics.\\n\\nQuestion: It can be inferred that   _  .\\nA) the American economy is having a hard time\\nB) Russia is making the situation worse on purpose\\nC) American export businesses would like a stronger dollar\\nD) Chinesemade goods remain as competitive as before in the USA\\nCorrect Answer: D",
+    "category": "economics",
+    "example_id": "high6710.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about history.\\n\\nQuestion: Mitch stepped between me and the exit because   _  .\\nA) he wanted to go out with me\\nB) he wanted to block my way out\\nC) he was trying to repay the situation in the consulting room\\nD) he wanted to show that the doctor could see the patient\\nCorrect Answer: B",
+    "category": "history",
+    "example_id": "high11857.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about literature.\\n\\nQuestion: The author mentions day care workers to show the importance of letting kids  _  .\\nA) eat well\\nB) help parents\\nC) do housework\\nD) do activities\\nCorrect Answer: D",
+    "category": "literature",
+    "example_id": "high13634.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about history.\\n\\nQuestion: If pets are left on their own outdoors in cold weather,they may  _  .\\nA) run short of clean water\\nB) dig deep holes for fun\\nC) dirty the snow nearby\\nD) get lost in the wild\\nCorrect Answer: A",
+    "category": "history",
+    "example_id": "high13930.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about history.\\n\\nQuestion: SAT exams will be less required in 2016 with the purpose of   _  .\\nA) getting more students interested in the entrance exam\\nB) making it easier for students to be admitted into colleges\\nC) offering chances for the students to be tested on every subject\\nD) testing the students better on the knowledge and skills they've learnt\\nCorrect Answer: D",
+    "category": "history",
+    "example_id": "high8253.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about science.\\n\\nQuestion: Mr Katzmarzyk holds the view that   _  .\\nA) the study doesn't benefit him at all\\nB) it's unnecessary to limit television time\\nC) emailing colleagues is better than a face-to-face talk\\nD) those taking exercises 30 minutes a day still can't sit long\\nCorrect Answer: D",
+    "category": "science",
+    "example_id": "high8746.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about literature.\\n\\nQuestion: Mr. Grey liked walking to his office because   _  .\\nA) he couldn't pay for the buses\\nB) he wanted to save money\\nC) he wanted to lose weight\\nD) he could do some exercise on the way\\nCorrect Answer: D",
+    "category": "literature",
+    "example_id": "middle2809.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about science.\\n\\nQuestion: Who is \"What Darwin Saw\" intended for?\\nA) Parents.\\nB) Teachers.\\nC) Researchers.\\nD) Children.\\nCorrect Answer: D",
+    "category": "science",
+    "example_id": "high21647.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about literature.\\n\\nQuestion: According to the passage, how many parts is a book report supposed to cover?\\nA) 3\\nB) 4\\nC) 5\\nD) 6\\nCorrect Answer: A",
+    "category": "literature",
+    "example_id": "high18587.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about economics.\\n\\nQuestion: From the passage we know that China's National Day is   _\\nA) January1\\nB) May 1\\nC) October1\\nD) December25\\nCorrect Answer: C",
+    "category": "economics",
+    "example_id": "high3456.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: We can guess when a giraffe sees a tiger   _  .\\nA) it will run away as fast as possible\\nB) it will run to eat the tiger\\nC) it will make the tiger bring it something to eat\\nD) it will make one of the smallest animals bring the tiger something to eat\\nCorrect Answer: A",
+    "category": "general",
+    "example_id": "middle2591.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: The direct reason why you feel anxious about tests is that   _  .\\nA) you are always expecting to take the first place in taking tests\\nB) you didn't do well in the past one or more tests\\nC) it was just rumor that led to your anxiety\\nD) you are not sure of your study ability and skills\\nCorrect Answer: B",
+    "category": "general",
+    "example_id": "high18748.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about history.\\n\\nQuestion: Consuming nations of natural gas need to   _  .\\nA) change the rules of the game\\nB) open markets in their backyards\\nC) build pretty facilities along the coast\\nD) have long-term policies for gas supply\\nCorrect Answer: D",
+    "category": "history",
+    "example_id": "high5136.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about literature.\\n\\nQuestion: What will you choose to improve the skills of living in the wild?\\nA) Ethnobotany Walk.\\nB) Short Cave Hike.\\nC) Lizard Hike.\\nD) Hokeb Ha Cave Hike\\nCorrect Answer: A",
+    "category": "literature",
+    "example_id": "high13610.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: How much should you pay if you want to have a statue of yourself printed?\\nA) 50,000yuan\\nB) 1000yuan\\nC) 500,000yuan\\nD) 100yuan\\nCorrect Answer: B",
+    "category": "general",
+    "example_id": "middle3785.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about literature.\\n\\nQuestion: In The Tale of Peter Rabbit, Peter  _  .\\nA) is caught by Mr. McGregor's cat\\nB) gathers onions to give to his mother\\nC) runs into a scarecrow when escaping\\nD) loses his clothes in Mr. McGregor's garden\\nCorrect Answer: D",
+    "category": "literature",
+    "example_id": "high1713.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: What does Mary's mother make?\\nA) Ice cream\\nB) A big cake\\nC) A small cake\\nD) A big card.\\nCorrect Answer: B",
+    "category": "general",
+    "example_id": "middle4456.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: From the passage we know Liu Huan was deeply moved by   _   song.\\nA) Na Ying's\\nB) Xu Haixing's\\nC) Huang Yong's\\nD) Zhang Yuxia's\\nCorrect Answer: B",
+    "category": "general",
+    "example_id": "middle6589.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about literature.\\n\\nQuestion: Which of the following is NOT TRUE according to the text?\\nA) In one of the eggs is a flower.\\nB) Jeremy didn't understand his teacher's instructions.\\nC) In one of the eggs is a butterfly.\\nD) There was nothing in Jeremy's egg.\\nCorrect Answer: B",
+    "category": "literature",
+    "example_id": "high13385.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: Which of the following is NOT true?\\nA) Qingdao is in the southeast of Shandong Province\\nB) No. 6 Beach is the longest of all the beaches.\\nC) There are six beaches in Qingdao.\\nD) You can see polar bears in Qingdao Polar Ocean World.\\nCorrect Answer: C",
+    "category": "general",
+    "example_id": "middle7181.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about literature.\\n\\nQuestion: For students with emotional problems, music might be   _  .\\nA) a toy\\nB) a punishment\\nC) a medicine\\nD) a puzzle\\nCorrect Answer: C",
+    "category": "literature",
+    "example_id": "high15277.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: In this passage, the writer mainly   _  .\\nA) describes two types of people\\nB) laughs at unhappy people\\nC) suggests ways to help unhappy people\\nD) tells people how to be happy in life\\nCorrect Answer: C",
+    "category": "general",
+    "example_id": "high10527.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: Gaddy felt   _   when he found himself trapped in the crocodile- infested area.\\nA) panicked but optimistic\\nB) nervous and hopeless\\nC) upset and regretful\\nD) frightened but calm\\nCorrect Answer: D",
+    "category": "general",
+    "example_id": "high4331.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about history.\\n\\nQuestion: Millions of years ago our earth was very   _  .\\nA) warm\\nB) hot\\nC) cool\\nD) cold\\nCorrect Answer: D",
+    "category": "history",
+    "example_id": "middle2062.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about science.\\n\\nQuestion: The sentence \"School and Einstein did not mix well.\" Really means   _  .\\nA) Einstein did not love his school\\nB) Einstein couldn't do as his teachers told him to\\nC) the school was not fit for him\\nD) there was no room for him in the school\\nCorrect Answer: B",
+    "category": "science",
+    "example_id": "high19079.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about literature.\\n\\nQuestion: What does Getting into Collegemainly talk about?\\nA) How to form a good habit in college.\\nB) What the top 10 American colleges are.\\nC) How to get used to the college life quickly.\\nD) How to get through the application process.\\nCorrect Answer: D",
+    "category": "literature",
+    "example_id": "high20181.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: When the twin brothers asked his name, the writer felt   _  .\\nA) surprised\\nB) angry\\nC) nervous\\nD) proud\\nCorrect Answer: C",
+    "category": "general",
+    "example_id": "high2279.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: How do you think Elizabeth was treated in the medical school?\\nA) Kindly.\\nB) Unfairly.\\nC) Normally.\\nD) Cruelly.\\nCorrect Answer: B",
+    "category": "general",
+    "example_id": "high3888.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about history.\\n\\nQuestion: After the Civil War broke out, Clara Barton   _  .\\nA) joined the army and fought bravely\\nB) went to Europe for further study\\nC) continued to work as a teacher\\nD) did a lot to help soldiers\\nCorrect Answer: D",
+    "category": "history",
+    "example_id": "high13329.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about history.\\n\\nQuestion: Which of the following is TRUE according to the passage?\\nA) \"Winter Wonderland\" is a song written by two brothers.\\nB) Most people feel very sad in winter.\\nC) \"California Dreaming\" is the most famous song about winter.\\nD) Winter is not always a happy time.\\nCorrect Answer: D",
+    "category": "history",
+    "example_id": "high20194.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about science.\\n\\nQuestion: We can infer from the passage that   _  .\\nA) Peyton has been admitted into the University of Miami\\nB) Peyton's sandbag has saved a lot of lives and possessions\\nC) Peyton has drawn a big picture of his sandbag\\nD) Peyton's sandbag could protect people from flooding better\\nCorrect Answer: D",
+    "category": "science",
+    "example_id": "high18274.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: A man in the western suburbs made a call to   _\\nA) know why Jordan stopped in a bad area\\nB) get a chance to become famous himself\\nC) let the writer know Jordan was not that nice\\nD) offer an example to show how Jordan helped others\\nCorrect Answer: C",
+    "category": "general",
+    "example_id": "high15878.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: The best title of the article is  _  .\\nA) One of the Cleanest Countries in the World\\nB) The Swiss Government\\nC) Recycling in Switzerland\\nD) Learning from the Swiss\\nCorrect Answer: C",
+    "category": "general",
+    "example_id": "middle5392.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: Which of the following is NOT true according to the passage?\\nA) People used to think that high self-esteem led to success.\\nB) According to the psychologists in the passage, high self-esteem is more negative than positive.\\nC) People with low self-esteem are less likely to depend on their friends.\\nD) People with high self-esteem tend to be prouder.\\nCorrect Answer: C",
+    "category": "general",
+    "example_id": "high18802.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: What the doctor said   _   the lady.\\nA) worried\\nB) interested\\nC) frightened\\nD) hurt\\nCorrect Answer: D",
+    "category": "general",
+    "example_id": "high6963.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about science.\\n\\nQuestion: Perceiving is an action that takes place   _  .\\nA) in our eyes\\nB) only when we think very hard about something\\nC) only under the direction of a psychologist\\nD) in every person's mind\\nCorrect Answer: D",
+    "category": "science",
+    "example_id": "high11117.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: What do you know from the passage?\\nA) The camps are free for little children.\\nB) There are mainly three activities at Full-day Camp.\\nC) Specialty camps are only open to young athletes.\\nD) The counselors at Summer Camps all have rich experience.\\nCorrect Answer: D",
+    "category": "general",
+    "example_id": "high14231.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: Suzy Jordan decorated a tree to   _  .\\nA) help Emily realize her dream\\nB) prepare for the Festival of Trees\\nC) show admiration for Emily Austin\\nD) call on more people to help Emily\\nCorrect Answer: C",
+    "category": "general",
+    "example_id": "high9359.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: If someone is talking about something you don't like, you should  _  according to the reading.\\nA) stop the conversation at once\\nB) be cheerful and relaxed\\nC) keep silent all the time\\nD) talk about something new\\nCorrect Answer: B",
+    "category": "general",
+    "example_id": "middle5124.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: What would be the best title for the text?\\nA) Higher education in India\\nB) Problems with Ananda Siksha Niketan\\nC) Babar Ali:the world's youngest head teacher\\nD) NSQE:a meeting that makes a difference in India\\nCorrect Answer: C",
+    "category": "general",
+    "example_id": "high14561.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: What can we see in the Abbey?\\nA) A big museum.\\nB) Tall towers.\\nC) Nice gardens.\\nD) A new church.\\nCorrect Answer: C",
+    "category": "general",
+    "example_id": "middle7402.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about literature.\\n\\nQuestion: What is the author's purpose of writing this passage?\\nA) To tell an interesting story.\\nB) To introduce a surprising way to earn money.\\nC) To solve a puzzling problem.\\nD) To present an exciting research.\\nCorrect Answer: B",
+    "category": "literature",
+    "example_id": "high7215.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: _   know(s) how many \"Hidden Mickeys\" there are in the park?\\nA) No one\\nB) The workers\\nC) Walt Disney\\nD) We\\nCorrect Answer: A",
+    "category": "general",
+    "example_id": "middle6986.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: What can you do at 8:00 p. m.?\\nA) Watch a drama.\\nB) Enjoy songs.\\nC) Have a rest.\\nD) Listen to a speech.\\nCorrect Answer: C",
+    "category": "general",
+    "example_id": "middle1768.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about history.\\n\\nQuestion: The air in Guozijian is fragrant because   _  .\\nA) the shops give off a smell\\nB) incenses in the shop and ancient books give off lots of scent\\nC) there are many sandalwood trees there\\nD) there is the Confucian Temple\\nCorrect Answer: B",
+    "category": "history",
+    "example_id": "high21387.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: People in London didn't want to go outdoors about 300 years ago because   _  .\\nA) there were no policemen in the streets\\nB) the city was very dirty\\nC) they were poor\\nD) there were so many thieves in the streets\\nCorrect Answer: D",
+    "category": "general",
+    "example_id": "middle2772.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: What does Matt Vella think about the Apple Watch?\\nA) Beautiful.\\nB) Exciting.\\nC) normal\\nD) Expensive.\\nCorrect Answer: B",
+    "category": "general",
+    "example_id": "high9926.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about literature.\\n\\nQuestion: A senior management team can make a bad decision because   _  .\\nA) the idea has the support of everyone around the table\\nB) everyone on the team is too tired to think clearly\\nC) the group puts a pressure to conform\\nD) they understand what each member means\\nCorrect Answer: C",
+    "category": "literature",
+    "example_id": "high2150.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about history.\\n\\nQuestion: Mark Twain and Tom Sawyer have the common hobbies EXCEPT  _  .\\nA) gambling\\nB) drinking\\nC) storytelling\\nD) drawing\\nCorrect Answer: D",
+    "category": "history",
+    "example_id": "high17620.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: Which of the following is TRUE of Indonesia?\\nA) It covers 17,500 islands\\nB) It's about 25,000 miles long\\nC) It's in the center of the Alpide\\nD) It's far from the Pacific Ring of Fire\\nCorrect Answer: A",
+    "category": "general",
+    "example_id": "high20802.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: It can be inferred from the passage that    .\\nA) the aircraft make a great difference to the cranes\\nB) the aircraft don't have an effect on the cranes\\nC) the cranes get lost frequently\\nD) the cranes fly to Florida nonstop\\nCorrect Answer: A",
+    "category": "general",
+    "example_id": "high16655.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about history.\\n\\nQuestion: What's the most important thing Zhang Kai wants to tell us ?\\nA) Lei Feng is Zhang's role model.\\nB) The Lei Feng spirit is outdated.\\nC) Helping others is a good thing..\\nD) We must be ready to help others.\\nCorrect Answer: D",
+    "category": "history",
+    "example_id": "middle4554.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about history.\\n\\nQuestion: You should do all the following EXCEPT    _  .\\nA) carrying your classmate on the back when you're riding a bike\\nB) phoning the police when you see a hit-and-run\\nC) helping people to the hospital if they are hurt in an accident\\nD) wearing your helmet while riding a motorbike\\nCorrect Answer: A",
+    "category": "history",
+    "example_id": "middle2729.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about literature.\\n\\nQuestion: How did the author form her view of life?\\nA) Through social experience.\\nB) By learning from her friends.\\nC) Through an unfortunate experience.\\nD) From her children and husband.\\nCorrect Answer: C",
+    "category": "literature",
+    "example_id": "high20132.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about economics.\\n\\nQuestion: What's the major problem that Ursula is facing now?\\nA) She is being troubled by roaches in her apartment.\\nB) The exterminator fails to kill the roaches on time.\\nC) She has become more afraid of roaches than before.\\nD) She can't find a cheap and comfortable apartment.\\nCorrect Answer: A",
+    "category": "economics",
+    "example_id": "high7449.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about history.\\n\\nQuestion: According to the passage, the future of newspapers   _  .\\nA) will be mainly connected with scientific research\\nB) will report more important political activities\\nC) will directly cover more on scientific research\\nD) will build a bridge between different people\\nCorrect Answer: C",
+    "category": "history",
+    "example_id": "high2951.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about literature.\\n\\nQuestion: Which of the following statement is TRUE?\\nA) You need not pay a commission for the safety of your traveler's checks.\\nB) People usually get traveler's checks from foreign banks.\\nC) Traveler's checks can be exchanged for the money of the country you visit.\\nD) You cannot get your passport until you get your traveler's checks.\\nCorrect Answer: C",
+    "category": "literature",
+    "example_id": "high11276.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about general.\\n\\nQuestion: What can we know from the passage?\\nA) Men should not worry about looking after their family any more in old age\\nB) Male actors, especially movie stars are easy to get bad--tempered when they get older and older.\\nC) The poorest women about the age of 50 can't live longer than the richest women at the same age.\\nD) Education has nothing to do with happy life in people's old age.\\nCorrect Answer: B",
+    "category": "general",
+    "example_id": "high3608.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about history.\\n\\nQuestion: The final purpose of launching Shenzhou-9 spacecraft is   _  .\\nA) to send the first female astronaut in space\\nB) to prepare for the foundation of a space station\\nC) to carry out a manual docking with the Tiangong-1\\nD) to catch up with the first-class technology worldwide\\nCorrect Answer: B",
+    "category": "history",
+    "example_id": "high22886.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about history.\\n\\nQuestion: The cloning of human beings is banned in   _  .\\nA) South Korea\\nB) the United States\\nC) both South Korea and the United States\\nD) neither South Korea nor the United States\\nCorrect Answer: A",
+    "category": "history",
+    "example_id": "high20198.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about literature.\\n\\nQuestion: The other old lady kept calling the author by the WRONG name because_.\\nA) she had a broken mind\\nB) she liked the author very much\\nC) she probably did so on purpose\\nD) she wanted to behave in a kind way\\nCorrect Answer: A",
+    "category": "literature",
+    "example_id": "high24270.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about literature.\\n\\nQuestion: The author mostly talks about   _  .\\nA) general rules for hiking in mountainous areas\\nB) steps to be taken against dangerous animals\\nC) general things that should be paid attention to in hiking\\nD) all the things that are needed in hiking\\nCorrect Answer: C",
+    "category": "literature",
+    "example_id": "high22370.txt"
+  },
+  {
+    "text": "Generate a multiple choice question about history.\\n\\nQuestion: What's Professor Xiao Ying's attitude toward Mo's works?\\nA) Supportive\\nB) Negative\\nC) Doubtful\\nD) Uninterested\\nCorrect Answer: B",
+    "category": "history",
+    "example_id": "high7616.txt"
+  }
+]

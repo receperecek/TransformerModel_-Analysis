@@ -1,0 +1,1602 @@
+[
+  {
+    "input_text": "generate question about what | category: history | difficulty: medium",
+    "output_text": "Question: What did the writer think of Timothy after learning about his typical day?\nA) Timothy was very hardworking.\nB) Timothy was being mistreated.\nC) Timothy had a heavy burden.\nD) Timothy was enjoying his childhood.\nCorrect Answer: C",
+    "topic": "what",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high5060.txt"
+  },
+  {
+    "input_text": "generate question about psychologist | category: history | difficulty: medium",
+    "output_text": "Question: Which of the following statements best describes the writer's opinion?\nA) Children should be allowed enough time to play.\nB) Playing board games works better than playing video games.\nC) The more they play, the more creative children will become.\nD) The depression caused by homework makes children unwilling to play.\nCorrect Answer: A",
+    "topic": "psychologist",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high5060.txt"
+  },
+  {
+    "input_text": "generate question about long | category: history | difficulty: medium",
+    "output_text": "Question: According to the passage, how long should a thirdgrader spend a day doing homework?\nA) About ten minutes.\nB) No more than twenty minutes.\nC) No more than thirty minutes.\nD) About fifty minutes.\nCorrect Answer: C",
+    "topic": "long",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high5060.txt"
+  },
+  {
+    "input_text": "generate question about From | category: history | difficulty: medium",
+    "output_text": "Question: According to the report,   _  .\nA) people won't necessarily lose jobs\nB) big companies will face fewer challenges\nC) small companies will win against big companies\nD) most people will become interested in technology\nCorrect Answer: A",
+    "topic": "From",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high14410.txt"
+  },
+  {
+    "input_text": "generate question about From | category: history | difficulty: medium",
+    "output_text": "Question: We can infer from the text that in the future   _  .\nA) people will face many difficulties\nB) people will take up more creative jobs\nC) artificial intelligence will threaten people's lives\nD) most jobs will be done in traditional workplaces\nCorrect Answer: B",
+    "topic": "From",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high14410.txt"
+  },
+  {
+    "input_text": "generate question about From | category: history | difficulty: medium",
+    "output_text": "Question: What is the attitude of most experts in artificial intelligence and robotics to the future?\nA) Mixed.\nB) Worried.\nC) Hopeful.\nD) Doubtful.\nCorrect Answer: C",
+    "topic": "From",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high14410.txt"
+  },
+  {
+    "input_text": "generate question about Most | category: history | difficulty: hard",
+    "output_text": "Question: What would be the best title for this passage?\nA) History of rings\nB) Interesting facts about rings\nC) Different beliefs about rings\nD) The meaning of the rings.\nCorrect Answer: A",
+    "topic": "Most",
+    "category": "history",
+    "difficulty": "hard",
+    "example_id": "high11466.txt"
+  },
+  {
+    "input_text": "generate question about Most | category: history | difficulty: hard",
+    "output_text": "Question: Which is NOT true according to the passage?\nA) The meaning of the rings remained unchanged.\nB) One should be careful of choosing a ring in a shop from different kinds.\nC) Jewish are so faithful to their beliefs to wear rings on the fourth finger.\nD) Now most people in the world still follow Roman Catholics traditionally.\nCorrect Answer: C",
+    "topic": "Most",
+    "category": "history",
+    "difficulty": "hard",
+    "example_id": "high11466.txt"
+  },
+  {
+    "input_text": "generate question about Most | category: history | difficulty: hard",
+    "output_text": "Question: What can we infer from the passage?\nA) Men were looked upon by women for thousands years.\nB) Only women have the right to make themselves beautiful.\nC) women wore rings thousands of years earlier than men.\nD) You can have an inscription put on the inside the band.\nCorrect Answer: C",
+    "topic": "Most",
+    "category": "history",
+    "difficulty": "hard",
+    "example_id": "high11466.txt"
+  },
+  {
+    "input_text": "generate question about which | category: history | difficulty: hard",
+    "output_text": "Question: According to the passage, which statement is NOT sure?\nA) Forgetting your wife's favourite flower is a very serious mistake.\nB) It is common to call an old acquaintance his given name.\nC) The writer was in his twenties when he met John in the store.\nD) John and the writer studied in the same college.\nCorrect Answer: D",
+    "topic": "which",
+    "category": "history",
+    "difficulty": "hard",
+    "example_id": "high3026.txt"
+  },
+  {
+    "input_text": "generate question about from | category: history | difficulty: hard",
+    "output_text": "Question: We can infer from the passage that   _  .\nA) The writer must have experienced such embarrassment many times\nB) The writer had difficulty remembering names because he was getting old\nC) Running through the alphabet was always an effective way of remembering an acquaintance's name for the writer\nD) Mrs. Ricca would have named one of her sons \"Bill\" if Billerica was not the name of a town north of Boston\nCorrect Answer: A",
+    "topic": "from",
+    "category": "history",
+    "difficulty": "hard",
+    "example_id": "high3026.txt"
+  },
+  {
+    "input_text": "generate question about Last | category: history | difficulty: medium",
+    "output_text": "Question: What's the best title for the passage?\nA) Tips on Paying Kids for Good Grades\nB) New Trends in Paying Kids for Good Grades\nC) Don't Pay Kids for Good Grades\nD) Good Grades Mean Good Rewards\nCorrect Answer: C",
+    "topic": "Last",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high16854.txt"
+  },
+  {
+    "input_text": "generate question about Last | category: history | difficulty: medium",
+    "output_text": "Question: It call be inferred from the passage that_.\nA) if you pay kids for good grades,they will take it for granted\nB) if you buy children pizza as a reward,they will work harder\nC) children will not ask for rewards when they enter high school\nD) good grades won't help kids make great progress in future\nCorrect Answer: A",
+    "topic": "Last",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high16854.txt"
+  },
+  {
+    "input_text": "generate question about Last | category: history | difficulty: medium",
+    "output_text": "Question: The author takes her neighbour as an example to show_.\nA) pizza is the best way to motivate children\nB) rewards are not the only way to motivate children\nC) getting rewards for good grades is common\nD) it is necessary to reward children for their good grades\nCorrect Answer: B",
+    "topic": "Last",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high16854.txt"
+  },
+  {
+    "input_text": "generate question about Last | category: history | difficulty: medium",
+    "output_text": "Question: Who are most probably interested in this passage?\nA) Parents.\nB) Children.\nC) Teachers.\nD) Businessmen.\nCorrect Answer: A",
+    "topic": "Last",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high16854.txt"
+  },
+  {
+    "input_text": "generate question about Uncle Tom | category: history | difficulty: medium",
+    "output_text": "Question: We can learn from the text that Vicki  _  .\nA) often received gifts from her father\nB) expected Uncle Tom to give her something expensive\nC) was sad because of her father's death\nD) liked and respected Uncle Tom\nCorrect Answer: D",
+    "topic": "Uncle Tom",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high13208.txt"
+  },
+  {
+    "input_text": "generate question about Uncle Tom | category: history | difficulty: medium",
+    "output_text": "Question: What kink of person is Uncle Tom?\nA) Thoughtful\nB) Humorous\nC) Mysterious\nD) Funny\nCorrect Answer: A",
+    "topic": "Uncle Tom",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high13208.txt"
+  },
+  {
+    "input_text": "generate question about Uncle Tom | category: history | difficulty: medium",
+    "output_text": "Question: What did Uncle Tom want to teach Vicki?\nA) How to respect others\nB) The meaning of gifts\nC) How to deal with gifts\nD) The value of a promise\nCorrect Answer: D",
+    "topic": "Uncle Tom",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high13208.txt"
+  },
+  {
+    "input_text": "generate question about Is | category: history | difficulty: medium",
+    "output_text": "Question: What's the best title for the passage?\nA) Father's generosity\nB) Father's considerate love\nC) The love for children\nD) Love's power\nCorrect Answer: B",
+    "topic": "Is",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high12024.txt"
+  },
+  {
+    "input_text": "generate question about Is | category: history | difficulty: medium",
+    "output_text": "Question: The author demonstrates her father's love for her mainly by  _  .\nA) suggestion\nB) reasoning\nC) examples\nD) argument\nCorrect Answer: C",
+    "topic": "Is",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high12024.txt"
+  },
+  {
+    "input_text": "generate question about Is | category: history | difficulty: medium",
+    "output_text": "Question: Which of the following is not TRUE?\nA) After the author got married, her father no longer get himself involved in her life.\nB) Now the father's economic condition is satisfying.\nC) The author's father was divorced when she was 11.\nD) The father has a great sense of responsibility.\nCorrect Answer: A",
+    "topic": "Is",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high12024.txt"
+  },
+  {
+    "input_text": "generate question about Is | category: history | difficulty: medium",
+    "output_text": "Question: The authors' two shopping experiences with father show  _  .\nA) father paid little attention to money\nB) father was quick in action\nC) father loved going shopping very much\nD) father paid great attention to his children's needs\nCorrect Answer: D",
+    "topic": "Is",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high12024.txt"
+  },
+  {
+    "input_text": "generate question about Today | category: general | difficulty: medium",
+    "output_text": "Question: The text is mainly about  _  .\nA) a strange man\nB) how roller skating began\nC) an unusual party\nD) how people enjoyed themselves in the 18th century\nCorrect Answer: B",
+    "topic": "Today",
+    "category": "general",
+    "difficulty": "medium",
+    "example_id": "high3538.txt"
+  },
+  {
+    "input_text": "generate question about Today | category: general | difficulty: medium",
+    "output_text": "Question: People thought Merlin was a dreamer because he  _  .\nA) often gave others surprises\nB) was a gifted musician\nC) was full of imagination\nD) invented the roller skates\nCorrect Answer: C",
+    "topic": "Today",
+    "category": "general",
+    "difficulty": "medium",
+    "example_id": "high3538.txt"
+  },
+  {
+    "input_text": "generate question about Today | category: general | difficulty: medium",
+    "output_text": "Question: Merlin put wheels under his shoes in order to  _  .\nA) test his invention\nB) arrive at the party sooner\nC) impress the party guests\nD) show his skill in walking on wheels\nCorrect Answer: C",
+    "topic": "Today",
+    "category": "general",
+    "difficulty": "medium",
+    "example_id": "high3538.txt"
+  },
+  {
+    "input_text": "generate question about At | category: literature | difficulty: medium",
+    "output_text": "Question: What was the speed of the first flight?\nA) 10 feet per second.\nB) 120 feet per minute.\nC) 12 feet per second.\nD) 1200 feet per hour.\nCorrect Answer: A",
+    "topic": "At",
+    "category": "literature",
+    "difficulty": "medium",
+    "example_id": "high23865.txt"
+  },
+  {
+    "input_text": "generate question about At | category: literature | difficulty: medium",
+    "output_text": "Question: The brothers constructed a number of kites in order to  _  .\nA) test the materials they would use for their plane\nB) prove that building a flying machine was possible\nC) see which shape could support the most weight\nD) improve the design of their plane's wings\nCorrect Answer: D",
+    "topic": "At",
+    "category": "literature",
+    "difficulty": "medium",
+    "example_id": "high23865.txt"
+  },
+  {
+    "input_text": "generate question about At | category: literature | difficulty: medium",
+    "output_text": "Question: Which of the following is true according to the passage?\nA) The Wright brothers built all the parts of their first plane.\nB) Wilbur Wright flew 852 feet on December 17, 1903.\nC) There was no wind on the day the Wright brothers flew.\nD) Orville Wright went on to become a professional pilot.\nCorrect Answer: B",
+    "topic": "At",
+    "category": "literature",
+    "difficulty": "medium",
+    "example_id": "high23865.txt"
+  },
+  {
+    "input_text": "generate question about Geneva | category: history | difficulty: medium",
+    "output_text": "Question: Which of the following is NOT suitable for describing Geneva?\nA) Capital of Peace.\nB) Palais des Nations.\nC) The World's Smallest Metropolis.\nD) The birthplace of the Swiss clock and watch making.\nCorrect Answer: B",
+    "topic": "Geneva",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high21866.txt"
+  },
+  {
+    "input_text": "generate question about Geneva | category: history | difficulty: medium",
+    "output_text": "Question: What do we learn about the Lake of Geneva from the text?\nA) It is the symbol of Geneva.\nB) It lies among the Jura Range.\nC) It has a direct passage to the ocean.\nD) It is a large body of water of tourist interest.\nCorrect Answer: D",
+    "topic": "Geneva",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high21866.txt"
+  },
+  {
+    "input_text": "generate question about what | category: history | difficulty: medium",
+    "output_text": "Question: What made the author deeply sad?\nA) The poor food for the patients.\nB) The sight he saw in the hospital.\nC) The hopeless patients in the hospital.\nD) The bad service of the hospital.\nCorrect Answer: B",
+    "topic": "what",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high10154.txt"
+  },
+  {
+    "input_text": "generate question about what | category: history | difficulty: medium",
+    "output_text": "Question: What's people's excuse for not visiting the old?\nA) They are too busy.\nB) They can't afford it.\nC) They live too far away.\nD) They usually travel abroad.\nCorrect Answer: A",
+    "topic": "what",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high10154.txt"
+  },
+  {
+    "input_text": "generate question about what | category: history | difficulty: medium",
+    "output_text": "Question: What can we learn from the passage?\nA) Time will tell the truth.\nB) People are afraid of being old.\nC) A doctor is important to old people.\nD) Respecting elderly people is a good tradition.\nCorrect Answer: B",
+    "topic": "what",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high10154.txt"
+  },
+  {
+    "input_text": "generate question about If | category: history | difficulty: medium",
+    "output_text": "Question: As a volunteer, only when you grow old enough can you   _  .\nA) plant trees on hills\nB) drive the elderly to church\nC) give advice to others\nD) help out in local libraries\nCorrect Answer: B",
+    "topic": "If",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high10760.txt"
+  },
+  {
+    "input_text": "generate question about If | category: history | difficulty: medium",
+    "output_text": "Question: It can be inferred from the passage that to be a volunteer,   _  .\nA) you can do experiments\nB) you must be very strong\nC) you need to work very long\nD) you can get something valuable\nCorrect Answer: D",
+    "topic": "If",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high10760.txt"
+  },
+  {
+    "input_text": "generate question about If | category: history | difficulty: medium",
+    "output_text": "Question: What's the best title of the passage?\nA) How to hunt for jobs\nB) Volunteer service in the west\nC) How to make friends\nD) How to work with animals\nCorrect Answer: B",
+    "topic": "If",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high10760.txt"
+  },
+  {
+    "input_text": "generate question about Memory | category: history | difficulty: medium",
+    "output_text": "Question: If you want to have a good memory,    _   .\nA) you should ask someone else to help you to remember things\nB) you should make a conscious effort to practice and exercise\nC) you should never stop learning\nD) you should try hard to remember things\nCorrect Answer: B",
+    "topic": "Memory",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high16116.txt"
+  },
+  {
+    "input_text": "generate question about Memory | category: history | difficulty: medium",
+    "output_text": "Question: In the passage, the writer seems to tell us    _   .\nA) forgetting things is serious and dangerous\nB) always forgetting things is understandable\nC) forgetting things at times is natural\nD) the ways to protect yourself from memory \"tricks\"\nCorrect Answer: C",
+    "topic": "Memory",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high16116.txt"
+  },
+  {
+    "input_text": "generate question about Memory | category: history | difficulty: medium",
+    "output_text": "Question: The best title for this passage is\"   _   \".\nA) How to Get a Good Memory\nB) Tricks' of Memory\nC) The Danger of Forgetfulness and Absent-mindedness\nD) Get Rid of Absent-mindedness\nCorrect Answer: B",
+    "topic": "Memory",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high16116.txt"
+  },
+  {
+    "input_text": "generate question about Let | category: history | difficulty: medium",
+    "output_text": "Question: The author's suggestion can help  _  .\nA) people solve emotional problems\nB) draw people's attention to the evening news\nC) college students get along well with others\nD) develop strong neighborhood relationships\nCorrect Answer: A",
+    "topic": "Let",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high19349.txt"
+  },
+  {
+    "input_text": "generate question about Let | category: history | difficulty: medium",
+    "output_text": "Question: According to the text, good books   _  .\nA) offer as much knowledge as TV does\nB) are more entertaining than TV\nC) should be made into films\nD) cannot be found easily\nCorrect Answer: B",
+    "topic": "Let",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high19349.txt"
+  },
+  {
+    "input_text": "generate question about Let | category: history | difficulty: medium",
+    "output_text": "Question: In the author's opinion, life without TV  _  .\nA) is not good for children's imagination\nB) will be accepted by more people\nC) used to be a lot of fun\nD) is not worth living\nCorrect Answer: C",
+    "topic": "Let",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high19349.txt"
+  },
+  {
+    "input_text": "generate question about Let | category: history | difficulty: medium",
+    "output_text": "Question: What would be the best title for the text?\nA) The future of television\nB) Turning off TV: a quiet hour\nC) Saying goodbye to television\nD) Effects of television on humans\nCorrect Answer: B",
+    "topic": "Let",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high19349.txt"
+  },
+  {
+    "input_text": "generate question about Atlantic City | category: history | difficulty: hard",
+    "output_text": "Question: We can learn from the beginning of the passage that   _\nA) the author lost his sight because of a car crash.\nB) the author wouldn't love life if the disaster didn't happen.\nC) the disaster made the author appreciate what he had.\nD) the disaster strengthened the author's desire to see.\nCorrect Answer: A",
+    "topic": "Atlantic City",
+    "category": "history",
+    "difficulty": "hard",
+    "example_id": "high1111.txt"
+  },
+  {
+    "input_text": "generate question about Atlantic City | category: history | difficulty: hard",
+    "output_text": "Question: What's the most difficult thing for the author?\nA) How to adjust himself to reality.\nB) Building up assurance that he can find his place in life.\nC) Learning to manage his life alone.\nD) How to invent a successful variation of baseball.\nCorrect Answer: B",
+    "topic": "Atlantic City",
+    "category": "history",
+    "difficulty": "hard",
+    "example_id": "high1111.txt"
+  },
+  {
+    "input_text": "generate question about Atlantic City | category: history | difficulty: hard",
+    "output_text": "Question: According to the passage, the baseball and encouragement offered by the man   _\nA) hurt the author's feeling.\nB) gave the author a deep impression.\nC) directly led to the invention of ground ball.\nD) inspired the author.\nCorrect Answer: B",
+    "topic": "Atlantic City",
+    "category": "history",
+    "difficulty": "hard",
+    "example_id": "high1111.txt"
+  },
+  {
+    "input_text": "generate question about Atlantic City | category: history | difficulty: hard",
+    "output_text": "Question: What is the best title for the passage?\nA) A Miserable Life\nB) Struggle Against Difficulties\nC) A Disaster Makes a Strong Person\nD) An Unforgetable Experience\nCorrect Answer: B",
+    "topic": "Atlantic City",
+    "category": "history",
+    "difficulty": "hard",
+    "example_id": "high1111.txt"
+  },
+  {
+    "input_text": "generate question about Today | category: general | difficulty: medium",
+    "output_text": "Question: He who considers himself to be better and more important than others is likely to  _  .\nA) have his head in the clouds\nB) be easy to deal with\nC) have a \"common sense\"\nD) have \"a big head\"\nCorrect Answer: D",
+    "topic": "Today",
+    "category": "general",
+    "difficulty": "medium",
+    "example_id": "high11629.txt"
+  },
+  {
+    "input_text": "generate question about Today | category: general | difficulty: medium",
+    "output_text": "Question: Which of the following expressions is similar to \"down to earth\"?\nA) \"his nose in the air\"\nB) \"go to his head\"\nC) \"both feet on the ground\"\nD) \"daydreamer\"\nCorrect Answer: C",
+    "topic": "Today",
+    "category": "general",
+    "difficulty": "medium",
+    "example_id": "high11629.txt"
+  },
+  {
+    "input_text": "generate question about Today | category: general | difficulty: medium",
+    "output_text": "Question: The passage is mainly about  _  .\nA) some popular American expressions\nB) how to be down to earth\nC) why to be honest and open\nD) how to deal with someone who is down to earth\nCorrect Answer: A",
+    "topic": "Today",
+    "category": "general",
+    "difficulty": "medium",
+    "example_id": "high11629.txt"
+  },
+  {
+    "input_text": "generate question about What | category: literature | difficulty: hard",
+    "output_text": "Question: What can we learn about responsibility?\nA) It's of secondary importance to discipline.\nB) It's the basic but leading quality in one's life.\nC) It has the same requirements for people as discipline.\nD) It's the most important factor in building one's character.\nCorrect Answer: B",
+    "topic": "What",
+    "category": "literature",
+    "difficulty": "hard",
+    "example_id": "high19572.txt"
+  },
+  {
+    "input_text": "generate question about What | category: literature | difficulty: hard",
+    "output_text": "Question: Those who escape from accepting responsibility    .\nA) can't achieve their goals in a short time\nB) can benefit from not growing up in the end\nC) can miss the advantages of being a responsible person\nD) can avoid the burdens of unpleasant or frightening things\nCorrect Answer: C",
+    "topic": "What",
+    "category": "literature",
+    "difficulty": "hard",
+    "example_id": "high19572.txt"
+  },
+  {
+    "input_text": "generate question about What | category: literature | difficulty: hard",
+    "output_text": "Question: What does George Bernard Shaw's saying imply?\nA) We should bear responsibility regardless of situations.\nB) We shouldn't owe failure to the sense of responsibility.\nC) We should first step out of our present circumstances.\nD) We shouldn't care what kind of situations we're in.\nCorrect Answer: A",
+    "topic": "What",
+    "category": "literature",
+    "difficulty": "hard",
+    "example_id": "high19572.txt"
+  },
+  {
+    "input_text": "generate question about What | category: literature | difficulty: hard",
+    "output_text": "Question: Why was the patient quite angry with the nurse and the housekeeper?\nA) Because he had slipped on the water by chance.\nB) Because he had to mop up the water by himself.\nC) Because he didn't like the noise made in hospital.\nD) Because he found them refusing their responsibility.\nCorrect Answer: D",
+    "topic": "What",
+    "category": "literature",
+    "difficulty": "hard",
+    "example_id": "high19572.txt"
+  },
+  {
+    "input_text": "generate question about Ways | category: history | difficulty: medium",
+    "output_text": "Question: From the passage we know that the fastest way to travel is   _  .\nA) by car\nB) by train\nC) by plane\nD) by boat\nCorrect Answer: C",
+    "topic": "Ways",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high17311.txt"
+  },
+  {
+    "input_text": "generate question about Ways | category: history | difficulty: medium",
+    "output_text": "Question: If we travel by car, we can   _  .\nA) only stop at the destination\nB) make our own timetable\nC) travel to a very far place in several minutes\nD) travel one thousand miles a day\nCorrect Answer: B",
+    "topic": "Ways",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high17311.txt"
+  },
+  {
+    "input_text": "generate question about Ways | category: history | difficulty: medium",
+    "output_text": "Question: How many ways to travel are mentioned in the passage?\nA) Five\nB) Six\nC) Three\nD) Four\nCorrect Answer: D",
+    "topic": "Ways",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high17311.txt"
+  },
+  {
+    "input_text": "generate question about Children | category: general | difficulty: medium",
+    "output_text": "Question: What is true about children when they play games?\nA) They can stop playing any time they like.\nB) They can test their personal abilities.\nC) They want to pick a better team.\nD) They don't need rules.\nCorrect Answer: A",
+    "topic": "Children",
+    "category": "general",
+    "difficulty": "medium",
+    "example_id": "high4821.txt"
+  },
+  {
+    "input_text": "generate question about Children | category: general | difficulty: medium",
+    "output_text": "Question: To become a leader in a game the child has to   _  .\nA) play well\nB) be popular among his playmates\nC) be confident in himself\nD) wait for his turn\nCorrect Answer: D",
+    "topic": "Children",
+    "category": "general",
+    "difficulty": "medium",
+    "example_id": "high4821.txt"
+  },
+  {
+    "input_text": "generate question about Children | category: general | difficulty: medium",
+    "output_text": "Question: What do we know about grown-ups?\nA) They are not interested in games.\nB) They find children's games too easy.\nC) They don't need a reason to play games.\nD) They don't understand children's games.\nCorrect Answer: B",
+    "topic": "Children",
+    "category": "general",
+    "difficulty": "medium",
+    "example_id": "high4821.txt"
+  },
+  {
+    "input_text": "generate question about Children | category: literature | difficulty: medium",
+    "output_text": "Question: The writer believes that   _  .\nA) children should make better rules for their games\nB) children should invite grow-ups to play with them\nC) children's games can do them a lot of good\nD) children play games without reasons\nCorrect Answer: C",
+    "topic": "Children",
+    "category": "literature",
+    "difficulty": "medium",
+    "example_id": "high4821.txt"
+  },
+  {
+    "input_text": "generate question about Carrying | category: history | difficulty: medium",
+    "output_text": "Question: Why did the three friends run across Eastern Europe?\nA) To look for a challenge.\nB) To raise money for charity.\nC) To experience Forrest Gump-style.\nD) To change people's attitudes on running.\nCorrect Answer: B",
+    "topic": "Carrying",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high23801.txt"
+  },
+  {
+    "input_text": "generate question about Carrying | category: history | difficulty: medium",
+    "output_text": "Question: W at can we know about Love 146?\nA) It  focuses on child trafficking.\nB) It has many branches in the UK.\nC) It is run by Tom,  Rob and Guy.\nD) It provides kids with medical aid.\nCorrect Answer: A",
+    "topic": "Carrying",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high23801.txt"
+  },
+  {
+    "input_text": "generate question about Carrying | category: history | difficulty: medium",
+    "output_text": "Question: Which of the following was a challenge for Tom in the run?\nA) The cold weather.\nB) The long distance.\nC) The tough terrain\nD) The necessary aids.\nCorrect Answer: A",
+    "topic": "Carrying",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high23801.txt"
+  },
+  {
+    "input_text": "generate question about Carrying | category: history | difficulty: medium",
+    "output_text": "Question: What is the purpose of this text?\nA) To solve a problem\nB) To get more people to join in.\nC) To tell an interesting story.\nD) To present a research result.\nCorrect Answer: B",
+    "topic": "Carrying",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high23801.txt"
+  },
+  {
+    "input_text": "generate question about Chances | category: history | difficulty: medium",
+    "output_text": "Question: In the opinion of C. Barr Taylor, we should  _  .\nA) think positively of shyness\nB) try to get rid of shyness\nC) attempt to be a little shy\nD) often help those shy people\nCorrect Answer: A",
+    "topic": "Chances",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high12290.txt"
+  },
+  {
+    "input_text": "generate question about Chances | category: history | difficulty: medium",
+    "output_text": "Question: The passage mentions the study by Southern Illinois University just to show that  _  .\nA) shy people use rich facial expressions\nB) shy people are good at observing others\nC) shyness can be used to reduce anxiety\nD) shyness can be used in social connections\nCorrect Answer: B",
+    "topic": "Chances",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high12290.txt"
+  },
+  {
+    "input_text": "generate question about Chances | category: history | difficulty: medium",
+    "output_text": "Question: We can know from the passage that shy people  _  .\nA) are good at getting used to a new environment\nB) often attach much importance to others' opinions\nC) hate to think a lot before taking an action\nD) are good at overcoming their feeling of insecurity\nCorrect Answer: B",
+    "topic": "Chances",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high12290.txt"
+  },
+  {
+    "input_text": "generate question about Before | category: literature | difficulty: medium",
+    "output_text": "Question: The purpose of the picture and the words below are to\nA) introduce a famous painting\nB) show the popularity of electronic devices\nC) recommend an exhibition on art\nD) raise the topic to be discussed\nCorrect Answer: D",
+    "topic": "Before",
+    "category": "literature",
+    "difficulty": "medium",
+    "example_id": "high23609.txt"
+  },
+  {
+    "input_text": "generate question about Before | category: literature | difficulty: medium",
+    "output_text": "Question: According to the text, what is the author's opinion about the word \"technology\"?\nA) It has changed the way of people's everyday life.\nB) It has brought great advantages and convenience to people.\nC) It has different meanings in different times.\nD) It includes more meanings than usually regarded.\nCorrect Answer: D",
+    "topic": "Before",
+    "category": "literature",
+    "difficulty": "medium",
+    "example_id": "high23609.txt"
+  },
+  {
+    "input_text": "generate question about Before | category: literature | difficulty: medium",
+    "output_text": "Question: According to the poll, the time people spend viewing content on electronic devices a day differs from_.\nA) one to three hours\nB) four to six hours\nC) one to more than ten hours\nD) seven to more than ten hours.\nCorrect Answer: C",
+    "topic": "Before",
+    "category": "literature",
+    "difficulty": "medium",
+    "example_id": "high23609.txt"
+  },
+  {
+    "input_text": "generate question about Before | category: literature | difficulty: medium",
+    "output_text": "Question: What is the topic of this text?\nA) How many hours a day people spend watching content on electronic devices\nB) The bad effects on people's health caused by using electronic devices too often.\nC) The proper time people take to use their electronic devices every day'\nD) People waste too much time in watching content on electronic devices.\nCorrect Answer: A",
+    "topic": "Before",
+    "category": "literature",
+    "difficulty": "medium",
+    "example_id": "high23609.txt"
+  },
+  {
+    "input_text": "generate question about The | category: history | difficulty: medium",
+    "output_text": "Question: What can be learned about the horses in the Melbourne Cup?\nA) They are all winners of a certain race.\nB) They are raised and trained by joint effort.\nC) They are chosen from ordinary horses.\nD) Their fates are determined by their trainers.\nCorrect Answer: B",
+    "topic": "The",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high19855.txt"
+  },
+  {
+    "input_text": "generate question about The | category: history | difficulty: medium",
+    "output_text": "Question: The racehorses are given handicaps so that   _  .\nA) they will weigh the same\nB) previous winners are unlikely to win\nC) the race will be fair enough\nD) they will be more adaptable to the race\nCorrect Answer: C",
+    "topic": "The",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high19855.txt"
+  },
+  {
+    "input_text": "generate question about The | category: history | difficulty: medium",
+    "output_text": "Question: It can be learned from the passage that   _  .\nA) the spectators of the Melbourne Cup must dress well\nB) the Melbourne Cup was intended for wealthy people\nC) the winner of the Melbourne Cup can earn a large fortune\nD) the Melbourne Cup is the best-known horserace worldwide\nCorrect Answer: B",
+    "topic": "The",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high19855.txt"
+  },
+  {
+    "input_text": "generate question about The | category: history | difficulty: medium",
+    "output_text": "Question: The passage can most probably be found in   _  .\nA) a sports journal\nB) a business newspaper\nC) an academic paper\nD) a health magazine\nCorrect Answer: A",
+    "topic": "The",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high19855.txt"
+  },
+  {
+    "input_text": "generate question about Whether | category: history | difficulty: medium",
+    "output_text": "Question: How are social robots different from household robots?\nA) They can control their emotions.\nB) They are more like humans.\nC) They do the normal housework.\nD) They respond to users more slowly.\nCorrect Answer: B",
+    "topic": "Whether",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high10255.txt"
+  },
+  {
+    "input_text": "generate question about Whether | category: history | difficulty: medium",
+    "output_text": "Question: What can Oshbot work as?\nA) A language teacher.\nB) A tour guide.\nC) A shop assistant.\nD) A private nurse.\nCorrect Answer: C",
+    "topic": "Whether",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high10255.txt"
+  },
+  {
+    "input_text": "generate question about Whether | category: history | difficulty: medium",
+    "output_text": "Question: What does the passage mainly present?\nA) A new design idea of household robots.\nB) Marketing strategies for social robots.\nC) Information on household robots.\nD) An introduction to social robots.\nCorrect Answer: D",
+    "topic": "Whether",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high10255.txt"
+  },
+  {
+    "input_text": "generate question about We | category: literature | difficulty: medium",
+    "output_text": "Question: By \"We should not take this privilege for granted\", the writer means that   _  .\nA) we have special right to do anything\nB) it is wrong to make use of the privilege\nC) knowledge is important in the digital society\nD) we should seize the chances the modern society offers\nCorrect Answer: D",
+    "topic": "We",
+    "category": "literature",
+    "difficulty": "medium",
+    "example_id": "high4657.txt"
+  },
+  {
+    "input_text": "generate question about We | category: history | difficulty: medium",
+    "output_text": "Question: The writer's attitude toward the digital society is   _  .\nA) critical\nB) positive\nC) neutral\nD) negative\nCorrect Answer: B",
+    "topic": "We",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high4657.txt"
+  },
+  {
+    "input_text": "generate question about Here | category: history | difficulty: medium",
+    "output_text": "Question: What is Brian Tracy's lifechanging advice about?\nA) Watching TV.\nB) Listening to MP3.\nC) Surfing the internet.\nD) Reading helpful books.\nCorrect Answer: D",
+    "topic": "Here",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high1266.txt"
+  },
+  {
+    "input_text": "generate question about Here | category: history | difficulty: medium",
+    "output_text": "Question: If you'd like to improve your work, you should  _   according to the writer.\nA) read work-related books\nB) become more energetic\nC) improve your study\nD) improve your relations\nCorrect Answer: A",
+    "topic": "Here",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high1266.txt"
+  },
+  {
+    "input_text": "generate question about Here | category: history | difficulty: medium",
+    "output_text": "Question: Which is NOT true about reading an hour a day?\nA) It will open up your mind.\nB) You will have about 260 hours a year to read.\nC) You will read lots of books and get much useful advice.\nD) It will probably bring great things and feelings into your life.\nCorrect Answer: B",
+    "topic": "Here",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high1266.txt"
+  },
+  {
+    "input_text": "generate question about Here | category: history | difficulty: medium",
+    "output_text": "Question: What should you do if you really don't have the money to read?\nA) To buy some books from amazon.com.\nB) To download MP3 free.\nC) To visit the public library.\nD) To borrow audiobooks and listen to them.\nCorrect Answer: C",
+    "topic": "Here",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high1266.txt"
+  },
+  {
+    "input_text": "generate question about Here | category: history | difficulty: medium",
+    "output_text": "Question: What is the writer's idea about audiobooks?\nA) They are more useful.\nB) Listening to audiobooks is easier than reading books.\nC) It's dangerous to listen to audiobooks while driving or riding.\nD) Audiobooks are a good solution to the problem of having no time to read.\nCorrect Answer: D",
+    "topic": "Here",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high1266.txt"
+  },
+  {
+    "input_text": "generate question about As | category: literature | difficulty: medium",
+    "output_text": "Question: How did the author feel after she picked up single skating?\nA) Thrilled.\nB) Confident.\nC) Disappointed.\nD) Proud.\nCorrect Answer: C",
+    "topic": "As",
+    "category": "literature",
+    "difficulty": "medium",
+    "example_id": "high24267.txt"
+  },
+  {
+    "input_text": "generate question about As | category: literature | difficulty: medium",
+    "output_text": "Question: What did the author do about the man's complaint?\nA) She told him how rude he was.\nB) She gave his money back.\nC) She asked her boss for help.\nD) She apologized with a smile.\nCorrect Answer: D",
+    "topic": "As",
+    "category": "literature",
+    "difficulty": "medium",
+    "example_id": "high24267.txt"
+  },
+  {
+    "input_text": "generate question about As | category: general | difficulty: medium",
+    "output_text": "Question: The passage is mainly about  _   .\nA) the author's skating life\nB) a lesson from skating\nC) the author's first job\nD) how to be a good waitress\nCorrect Answer: C",
+    "topic": "As",
+    "category": "general",
+    "difficulty": "medium",
+    "example_id": "high24267.txt"
+  },
+  {
+    "input_text": "generate question about Bali | category: history | difficulty: medium",
+    "output_text": "Question: Bali is distinguished from the rest of Indonesia by   _  .\nA) people's tight family relationship\nB) the family customs and traditions\nC) people's great love for religion\nD) the influence of religion on their culture\nCorrect Answer: D",
+    "topic": "Bali",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high6903.txt"
+  },
+  {
+    "input_text": "generate question about Bali | category: history | difficulty: medium",
+    "output_text": "Question: When a person dies in Bali, it is a common practice to   _  .\nA) express deep sorrow at his death\nB) celebrate the death like a great event\nC) sing and dance joyfully in his honor\nD) remember what he did in his lifetime\nCorrect Answer: B",
+    "topic": "Bali",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high6903.txt"
+  },
+  {
+    "input_text": "generate question about Bali | category: history | difficulty: medium",
+    "output_text": "Question: What is the text mainly about?\nA) Balinese religion.\nB) The lifestyle of Balinese.\nC) Balinese culture.\nD) The tourism in Bali.\nCorrect Answer: C",
+    "topic": "Bali",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high6903.txt"
+  },
+  {
+    "input_text": "generate question about Planted | category: history | difficulty: medium",
+    "output_text": "Question: The author asks us to pay more attention to roses because  _  .\nA) roses can represent love and life\nB) roses are very sweet\nC) we are so busy as to ignore roses\nD) roses have some unknown uses\nCorrect Answer: D",
+    "topic": "Planted",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high19244.txt"
+  },
+  {
+    "input_text": "generate question about Planted | category: history | difficulty: medium",
+    "output_text": "Question: Protein GOPO(R) found in rose hips can do all the following EXCEPT  _  .\nA) protecting vulnerable cartilage\nB) improving mood\nC) improving sleep quality of normal people\nD) improving the life of those affected by arthritis\nCorrect Answer: C",
+    "topic": "Planted",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high19244.txt"
+  },
+  {
+    "input_text": "generate question about Planted | category: history | difficulty: medium",
+    "output_text": "Question: What would be the best title for the passage?\nA) In Pain? Stop and Smell the Roses\nB) Roses, the Center of Praise\nC) Roses, Symbol of Love and Life\nD) Sorry Shakespeare, No Other Rose Could Smell as Sweet\nCorrect Answer: A",
+    "topic": "Planted",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high19244.txt"
+  },
+  {
+    "input_text": "generate question about The | category: history | difficulty: medium",
+    "output_text": "Question: What may be the best title for this passage?\nA) Control and Prevention of Forest Fires\nB) How to Keep Ecological Balance\nC) Effects of Forest Fires\nD) Methods of Fire Spread Control\nCorrect Answer: A",
+    "topic": "The",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high6763.txt"
+  },
+  {
+    "input_text": "generate question about The | category: history | difficulty: medium",
+    "output_text": "Question: Firefighters get rid of all fuel in all area in order to   _  .\nA) keep close monitoring of forest fires\nB) prevent the forest fire from occurring\nC) protect the animals there\nD) stop the wildfire from spreading\nCorrect Answer: D",
+    "topic": "The",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high6763.txt"
+  },
+  {
+    "input_text": "generate question about The | category: history | difficulty: medium",
+    "output_text": "Question: The government arranges some controlled burns to  _  .\nA) burn the rubbish and keep the forest clean\nB) help keep ecological balance of nature\nC) reduce fuel buildup and limit forest fires spread\nD) provide reasonable conditions for some plants'growth\nCorrect Answer: C",
+    "topic": "The",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high6763.txt"
+  },
+  {
+    "input_text": "generate question about The | category: history | difficulty: medium",
+    "output_text": "Question: A controlled forest fire may play a positive role because   _  .\nA) a new forest will appear soon\nB) it promotes the development of some seeds\nC) nature keeps its balance only by wildfires\nD) it makes the trees grow faster than before\nCorrect Answer: B",
+    "topic": "The",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high6763.txt"
+  },
+  {
+    "input_text": "generate question about Every | category: general | difficulty: medium",
+    "output_text": "Question: Why did Amanda feel regretful after the competition?\nA) Because she wasn't admitted to the club.\nB) Because she dropped her ribbon suddenly.\nC) Because she broke the rule of the competition.\nD) Because she didn't try her best to compete.\nCorrect Answer: D",
+    "topic": "Every",
+    "category": "general",
+    "difficulty": "medium",
+    "example_id": "high8508.txt"
+  },
+  {
+    "input_text": "generate question about Every | category: general | difficulty: medium",
+    "output_text": "Question: What did Amanda try to hide on the way back?\nA) Her silent tears.\nB) The disappointing scores.\nC) Her dirty makeup.\nD) The evidence of failure.\nCorrect Answer: A",
+    "topic": "Every",
+    "category": "general",
+    "difficulty": "medium",
+    "example_id": "high8508.txt"
+  },
+  {
+    "input_text": "generate question about Every | category: general | difficulty: medium",
+    "output_text": "Question: Which words reflect the change of the mother's emotions?\nA) Painful--impatient--concerned\nB) Concerned--frustrated--painful\nC) Satisfied--painful--frustrated\nD) Frustrated--angry--painful\nCorrect Answer: B",
+    "topic": "Every",
+    "category": "general",
+    "difficulty": "medium",
+    "example_id": "high8508.txt"
+  },
+  {
+    "input_text": "generate question about Every | category: general | difficulty: medium",
+    "output_text": "Question: What did Amanda determine to do?\nA) Never cry in face of her mom.\nB) Never compete as a gymnast.\nC) Never involve herself in self-pity.\nD) Never make up before games.\nCorrect Answer: C",
+    "topic": "Every",
+    "category": "general",
+    "difficulty": "medium",
+    "example_id": "high8508.txt"
+  },
+  {
+    "input_text": "generate question about Every | category: general | difficulty: medium",
+    "output_text": "Question: The best title of the passage is probably   _  .\nA) My painful experience as a gymnast\nB) The tears I wiped away for my mother\nC) The fiercest competition I lost\nD) The worst thing I ever felt: regret\nCorrect Answer: D",
+    "topic": "Every",
+    "category": "general",
+    "difficulty": "medium",
+    "example_id": "high8508.txt"
+  },
+  {
+    "input_text": "generate question about In | category: history | difficulty: medium",
+    "output_text": "Question: Why has the author's mother always kept the notepad and pencil in the kitchen?\nA) To leave messages.\nB) To list her everyday tasks.\nC) To write down a flash of a thought.\nD) To note down maths problems.\nCorrect Answer: C",
+    "topic": "In",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high21540.txt"
+  },
+  {
+    "input_text": "generate question about In | category: history | difficulty: medium",
+    "output_text": "Question: What is the author's original opinion about the wooden stand?\nA) It has great value for the family.\nB) It should be passed on to the next generation.\nC) It brings her back to her lonely childhood.\nD) It needs to be replaced by a better one.\nCorrect Answer: D",
+    "topic": "In",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high21540.txt"
+  },
+  {
+    "input_text": "generate question about In | category: history | difficulty: medium",
+    "output_text": "Question: The author feels ashamed for  _       .\nA) not making good use of time as her mother did\nB) giving her mother a lot of trouble\nC) blaming her mother wrongly\nD) not making any achievement in her field\nCorrect Answer: A",
+    "topic": "In",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high21540.txt"
+  },
+  {
+    "input_text": "generate question about In | category: history | difficulty: medium",
+    "output_text": "Question: In the author's mind, her mother is   _\nA) strange in behaviour\nB) fond of collecting old things\nC) devoted to her research\nD) careless of her children\nCorrect Answer: C",
+    "topic": "In",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high21540.txt"
+  },
+  {
+    "input_text": "generate question about How | category: history | difficulty: medium",
+    "output_text": "Question: According to the passage, if your bill for barmen and wine is $50, you will probably tip the steward   _  .\nA) $3.50\nB) $prefix = st1 /3.00\nC) $6.50\nD) $10.00\nCorrect Answer: C",
+    "topic": "How",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high18361.txt"
+  },
+  {
+    "input_text": "generate question about How | category: history | difficulty: medium",
+    "output_text": "Question: How many ways does the passage mention on how to tip the waiters?\nA) 3.\nB) 2.\nC) 4.\nD) 5.\nCorrect Answer: A",
+    "topic": "How",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high18361.txt"
+  },
+  {
+    "input_text": "generate question about How | category: history | difficulty: medium",
+    "output_text": "Question: According to the passage, which of the following is NOT true?\nA) Sometimes you must spend more money tipping waiters on cruise.\nB) In the line Seabourn, you must tip crew members for the special service.\nC) In some lines, you can bargain on how much to tip.\nD) Generally speaking, maitre d' can get the most tips.\nCorrect Answer: B",
+    "topic": "How",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high18361.txt"
+  },
+  {
+    "input_text": "generate question about How | category: history | difficulty: medium",
+    "output_text": "Question: The passage is written mainly for the readers who are   _  .\nA) travelers on cruise to America\nB) students to foreign countries to study\nC) tourists not knowing how to tip in hotels\nD) travelers on cruise the first time\nCorrect Answer: D",
+    "topic": "How",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high18361.txt"
+  },
+  {
+    "input_text": "generate question about In | category: literature | difficulty: medium",
+    "output_text": "Question: Which of the following may NOT often appear in fairy tales?\nA) Glass slippers\nB) Winding roads\nC) Sad endings\nD) Bad witches.\nCorrect Answer: C",
+    "topic": "In",
+    "category": "literature",
+    "difficulty": "medium",
+    "example_id": "high12282.txt"
+  },
+  {
+    "input_text": "generate question about In | category: literature | difficulty: medium",
+    "output_text": "Question: What is the message expressed in the passage?\nA) Be positive about life\nB) Write your own stories.\nC) Parents should tell fairy tales to their kids\nD) There are many problems in school education\nCorrect Answer: A",
+    "topic": "In",
+    "category": "literature",
+    "difficulty": "medium",
+    "example_id": "high12282.txt"
+  },
+  {
+    "input_text": "generate question about Although | category: general | difficulty: medium",
+    "output_text": "Question: What does the passage mainly discuss?\nA) The problems faced by leaders.\nB) How social groups determine who will lead them.\nC) How leadership differs in small and large groups.\nD) The role of leaders in social groups.\nCorrect Answer: D",
+    "topic": "Although",
+    "category": "general",
+    "difficulty": "medium",
+    "example_id": "high20651.txt"
+  },
+  {
+    "input_text": "generate question about Although | category: general | difficulty: medium",
+    "output_text": "Question: The passage mentions all of the following ways by which people can become leaders EXCEPT   _  .\nA) specific leadership training\nB) formal election process\nC) recruitment\nD) traditional cultural patterns\nCorrect Answer: A",
+    "topic": "Although",
+    "category": "general",
+    "difficulty": "medium",
+    "example_id": "high20651.txt"
+  },
+  {
+    "input_text": "generate question about Although | category: literature | difficulty: medium",
+    "output_text": "Question: In mentioning \"natural leaders\" in Line 4, the author is making the point that   _  .\nA) few people qualify as \"natural leaders\"\nB) \"natural leaders\" share a similar set of characteristics\nC) there is no proof that \"natural leaders\" exist\nD) \"natural leaders\" are easily accepted by the members of a group\nCorrect Answer: C",
+    "topic": "Although",
+    "category": "literature",
+    "difficulty": "medium",
+    "example_id": "high20651.txt"
+  },
+  {
+    "input_text": "generate question about Although | category: general | difficulty: medium",
+    "output_text": "Question: The passage indicates that instrumental leaders generally focus on   _  .\nA) sharing responsibility with group members\nB) achieving a goal\nC) identifying new leaders\nD) ensuring harmonious relationships\nCorrect Answer: B",
+    "topic": "Although",
+    "category": "general",
+    "difficulty": "medium",
+    "example_id": "high20651.txt"
+  },
+  {
+    "input_text": "generate question about that | category: history | difficulty: medium",
+    "output_text": "Question: The author thinks that the plant communication  _\nA) is  ly a new idea\nB) is a sign of plant intelligence\nC) is related to animal communication\nD) is interesting and fascinating\nCorrect Answer: D",
+    "topic": "that",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high23335.txt"
+  },
+  {
+    "input_text": "generate question about clover | category: history | difficulty: medium",
+    "output_text": "Question: Clover plants warn each other when danger is nearby by  _\nA) making sounds\nB) releasing chemicals\nC) strengthening mechanical resistance\nD) sending internal signals\nCorrect Answer: D",
+    "topic": "clover",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high23335.txt"
+  },
+  {
+    "input_text": "generate question about plant | category: history | difficulty: medium",
+    "output_text": "Question: The author's attitude towards plant intelligence is  _\nA) unconcerned\nB) doubtful\nC) positive\nD) hopeful.\nCorrect Answer: B",
+    "topic": "plant",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high23335.txt"
+  },
+  {
+    "input_text": "generate question about what | category: history | difficulty: medium",
+    "output_text": "Question: What's the best title for the passage?\nA) Does Plant Communication Really Exist?\nB) Some Discoveries About Clover Plant\nC) Does Plant Communication Imply Intelligence?\nD) A New Study on Plant Communication\nCorrect Answer: C",
+    "topic": "what",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high23335.txt"
+  },
+  {
+    "input_text": "generate question about Normally | category: history | difficulty: medium",
+    "output_text": "Question: Normally a student would at least attend   _   classes each week.\nA) 36\nB) 12\nC) 20\nD) 15\nCorrect Answer: B",
+    "topic": "Normally",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high21509.txt"
+  },
+  {
+    "input_text": "generate question about Normally | category: history | difficulty: medium",
+    "output_text": "Question: American university students are usually under pressure of work because   _  .\nA) their academic performance will affect their future careers\nB) they are heavily involved in student affairs\nC) they have to obey university discipline\nD) they want to run for positions of authority\nCorrect Answer: A",
+    "topic": "Normally",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high21509.txt"
+  },
+  {
+    "input_text": "generate question about Normally | category: history | difficulty: medium",
+    "output_text": "Question: Some students are enthusiastic for position in student organizations probably because   _  .\nA) they hate the constant pressure and strain of their study\nB) they will then be able to stay longer in the university\nC) such positions help them get better jobs\nD) such positions are usually well paid\nCorrect Answer: C",
+    "topic": "Normally",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high21509.txt"
+  },
+  {
+    "input_text": "generate question about Normally | category: history | difficulty: medium",
+    "output_text": "Question: The student organizations seem to be effective in    _  .\nA) dealing with the academic affairs of the university\nB) ensuring that the students obey university regulations\nC) evaluating students' performance by bringing them before a court\nD) keeping up the students' enthusiasm for social activities.\nCorrect Answer: B",
+    "topic": "Normally",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high21509.txt"
+  },
+  {
+    "input_text": "generate question about At | category: general | difficulty: medium",
+    "output_text": "Question: Which of the following statements is TRUE according to the passage?\nA) The writer had her violin lessons every day.\nB) The writer disliked the kids who hated the violin.\nC) The writer usually played music in school concerts.\nD) At first the writer was not active in learning the violin.\nCorrect Answer: D",
+    "topic": "At",
+    "category": "general",
+    "difficulty": "medium",
+    "example_id": "high9481.txt"
+  },
+  {
+    "input_text": "generate question about At | category: general | difficulty: medium",
+    "output_text": "Question: The passage didn't say directly but we can learn that  _  .\nA) Moira was a good neighbor\nB) the writer was a good singer\nC) Moira was a good organizer\nD) the writer was a music teacher\nCorrect Answer: C",
+    "topic": "At",
+    "category": "general",
+    "difficulty": "medium",
+    "example_id": "high9481.txt"
+  },
+  {
+    "input_text": "generate question about At | category: general | difficulty: medium",
+    "output_text": "Question: What would be the best title for the passage?\nA) My Way to Success.\nB) My Invaluable Friend.\nC) My Middle School Life.\nD) How I learned the Violin.\nCorrect Answer: B",
+    "topic": "At",
+    "category": "general",
+    "difficulty": "medium",
+    "example_id": "high9481.txt"
+  },
+  {
+    "input_text": "generate question about My | category: history | difficulty: hard",
+    "output_text": "Question: The author wakes up suddenly this morning because   _  .\nA) it is a dark grey morning\nB) it is time for her to make breakfast\nC) it is her father's birthday\nD) she doesn't want to go to school\nCorrect Answer: C",
+    "topic": "My",
+    "category": "history",
+    "difficulty": "hard",
+    "example_id": "high22475.txt"
+  },
+  {
+    "input_text": "generate question about My | category: history | difficulty: hard",
+    "output_text": "Question: Which of the following statements is NOT true?\nA) The author's father left home when she was twelve.\nB) The author has drawn more than five pictures of her father.\nC) The author's mother won't hear a word about her father.\nD) The author's brother is a worker.\nCorrect Answer: A",
+    "topic": "My",
+    "category": "history",
+    "difficulty": "hard",
+    "example_id": "high22475.txt"
+  },
+  {
+    "input_text": "generate question about My | category: history | difficulty: hard",
+    "output_text": "Question: We can infer from the article that the author is   _   her father.\nA) forgiving\nB) blaming\nC) missing\nD) defending\nCorrect Answer: C",
+    "topic": "My",
+    "category": "history",
+    "difficulty": "hard",
+    "example_id": "high22475.txt"
+  },
+  {
+    "input_text": "generate question about Homework | category: science | difficulty: medium",
+    "output_text": "Question: Researchers did experiments on kids in order to find out   _  .\nA) how they really feel when they are learning\nB) whether mood affects their learning ability\nC) what methods are easy for kids to learn\nD) the relationship between sadness and happiness\nCorrect Answer: B",
+    "topic": "Homework",
+    "category": "science",
+    "difficulty": "medium",
+    "example_id": "high63.txt"
+  },
+  {
+    "input_text": "generate question about Homework | category: science | difficulty: medium",
+    "output_text": "Question: The researchers found in the first experiment that   _  .\nA) kids who listened to happy music turned out to be energetic\nB) kids who listened to sad music liked to choose smiley faces\nC) kids worked harder in the background of happy music\nD) sad music helped kids find out small shapes quickly\nCorrect Answer: D",
+    "topic": "Homework",
+    "category": "science",
+    "difficulty": "medium",
+    "example_id": "high63.txt"
+  },
+  {
+    "input_text": "generate question about Homework | category: science | difficulty: medium",
+    "output_text": "Question: What can we learn from the text?\nA) The researchers will continue to do experiments.\nB) The researchers have found a clear answer.\nC) The experiments are popular among kids.\nD) Kids change their feelings more easily.\nCorrect Answer: A",
+    "topic": "Homework",
+    "category": "science",
+    "difficulty": "medium",
+    "example_id": "high63.txt"
+  },
+  {
+    "input_text": "generate question about Homework | category: science | difficulty: medium",
+    "output_text": "Question: We can infer that the text is   _  .\nA) a science survey\nB) a research report\nC) a school project\nD) an introduction to an experiment\nCorrect Answer: B",
+    "topic": "Homework",
+    "category": "science",
+    "difficulty": "medium",
+    "example_id": "high63.txt"
+  },
+  {
+    "input_text": "generate question about Does | category: general | difficulty: medium",
+    "output_text": "Question: Mr. Dyson left the Design Museum because he thought the museum  _  .\nA) didn't increase the number of visitors\nB) couldn't provide scholarships for learners\nC) wasn't loyal to its original purpose of learning\nD) didn't have great appeal for serious industrial design\nCorrect Answer: C",
+    "topic": "Does",
+    "category": "general",
+    "difficulty": "medium",
+    "example_id": "high5302.txt"
+  },
+  {
+    "input_text": "generate question about Does | category: literature | difficulty: medium",
+    "output_text": "Question: The author believes that people buy the Dyson vacuum cleaner because  _  .\nA) it has very good suction\nB) it is fashionable\nC) it sells well around the world\nD) it is invented by James Dyson\nCorrect Answer: B",
+    "topic": "Does",
+    "category": "literature",
+    "difficulty": "medium",
+    "example_id": "high5302.txt"
+  },
+  {
+    "input_text": "generate question about Does | category: history | difficulty: medium",
+    "output_text": "Question: What is the author's attitude towards the form of a product?\nA) Optimistic.\nB) Doubtful.\nC) Disapproving.\nD) Objective.\nCorrect Answer: D",
+    "topic": "Does",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high5302.txt"
+  },
+  {
+    "input_text": "generate question about There | category: general | difficulty: medium",
+    "output_text": "Question: What is this passage mainly about?\nA) What a true friend is like.\nB) Three kinds of friends in our life.\nC) The role that friends play in our life.\nD) Why there are different kinds of friends.\nCorrect Answer: B",
+    "topic": "There",
+    "category": "general",
+    "difficulty": "medium",
+    "example_id": "high21455.txt"
+  },
+  {
+    "input_text": "generate question about There | category: literature | difficulty: medium",
+    "output_text": "Question: According to the writer,when a friend of the first type acts in an annoying way,you   _  .\nA) can tell him/her about it directly\nB) should stay away from him/her\nC) should advise him/her to correct his/her behavior\nD) may find it hard to tell him/her not to do so\nCorrect Answer: D",
+    "topic": "There",
+    "category": "literature",
+    "difficulty": "medium",
+    "example_id": "high21455.txt"
+  },
+  {
+    "input_text": "generate question about There | category: general | difficulty: medium",
+    "output_text": "Question: Which of the following statements is WRONG about the second type of friend?\nA) They are only social partners.\nB) You don't talk very often with them.\nC) You don't share your secrets with them.\nD) They are called \"pest friends\" by the writer.\nCorrect Answer: D",
+    "topic": "There",
+    "category": "general",
+    "difficulty": "medium",
+    "example_id": "high21455.txt"
+  },
+  {
+    "input_text": "generate question about susie | category: history | difficulty: medium",
+    "output_text": "Question: After Susie dumped water in his lap, the boy was in a state of   _  .\nA) disappointment\nB) relief\nC) anxiety\nD) anger\nCorrect Answer: B",
+    "topic": "susie",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high3790.txt"
+  },
+  {
+    "input_text": "generate question about other | category: history | difficulty: medium",
+    "output_text": "Question: What did the other kids do after the incident?\nA) They offered him dry clothes.\nB) They laughed at the boy rudely.\nC) They helped the boy do the cleaning.\nD) They urged the boy to get out angrily.\nCorrect Answer: C",
+    "topic": "other",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high3790.txt"
+  },
+  {
+    "input_text": "generate question about susie | category: history | difficulty: medium",
+    "output_text": "Question: Why did Susie dump water in the boy's lap?\nA) The boy asked her to do so.\nB) She just did it by accident.\nC) The teacher told her to do so.\nD) She knew the boy's trouble.\nCorrect Answer: D",
+    "topic": "susie",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high3790.txt"
+  },
+  {
+    "input_text": "generate question about susie | category: history | difficulty: medium",
+    "output_text": "Question: Besides Susie,   _   also knows what had really happened to the boy.\nA) Martha\nB) Jack\nC) the teacher\nD) the boys\nCorrect Answer: C",
+    "topic": "susie",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high3790.txt"
+  },
+  {
+    "input_text": "generate question about Every | category: history | difficulty: medium",
+    "output_text": "Question: There is   _   special on this wall.\nA) something\nB) anything\nC) nothing\nD) everything\nCorrect Answer: A",
+    "topic": "Every",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high169.txt"
+  },
+  {
+    "input_text": "generate question about Every | category: history | difficulty: medium",
+    "output_text": "Question: What was the \"VICTORY\" written in?\nA) Chalk\nB) Pencil\nC) Pen\nD) Brush\nCorrect Answer: B",
+    "topic": "Every",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high169.txt"
+  },
+  {
+    "input_text": "generate question about Every | category: history | difficulty: medium",
+    "output_text": "Question: When has the poem been written?\nA) At the beginning of the last semester.\nB) At the end of the year.\nC) At the end of the last semester.\nD) At the beginning of the last month.\nCorrect Answer: C",
+    "topic": "Every",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high169.txt"
+  },
+  {
+    "input_text": "generate question about Every | category: history | difficulty: medium",
+    "output_text": "Question: What's the title of the passage?\nA) The Pictures of the Wall\nB) The Feelings of the Students\nC) The Patterns of the Classroom\nD) The Hope of the Writer\nCorrect Answer: C",
+    "topic": "Every",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high169.txt"
+  },
+  {
+    "input_text": "generate question about No | category: general | difficulty: easy",
+    "output_text": "Question: John was perhaps   _  .\nA) a painter\nB) an expert on painting\nC) a visitor to the museum\nD) a man working in the museum\nCorrect Answer: D",
+    "topic": "No",
+    "category": "general",
+    "difficulty": "easy",
+    "example_id": "high1443.txt"
+  },
+  {
+    "input_text": "generate question about No | category: general | difficulty: easy",
+    "output_text": "Question: John found the painting   _  .\nA) before the museum opened\nB) after the museum was closed\nC) during his visit to the museum\nD) while he was enjoying his walk\nCorrect Answer: B",
+    "topic": "No",
+    "category": "general",
+    "difficulty": "easy",
+    "example_id": "high1443.txt"
+  },
+  {
+    "input_text": "generate question about No | category: general | difficulty: easy",
+    "output_text": "Question: The boy began to cry before the painting because   _  .\nA) he was afraid of it\nB) he thought it was his painting\nC) he wanted to have the painting back\nD) Both B and C\nCorrect Answer: D",
+    "topic": "No",
+    "category": "general",
+    "difficulty": "easy",
+    "example_id": "high1443.txt"
+  },
+  {
+    "input_text": "generate question about No | category: general | difficulty: easy",
+    "output_text": "Question: After the director heard what the woman and the boy said, he must be very   _  .\nA) angry\nB) afraid\nC) surprised\nD) proud\nCorrect Answer: C",
+    "topic": "No",
+    "category": "general",
+    "difficulty": "easy",
+    "example_id": "high1443.txt"
+  },
+  {
+    "input_text": "generate question about No | category: general | difficulty: easy",
+    "output_text": "Question: All the experts thought the painting good because   _  .\nA) it was really very beautiful and had very deep meaning\nB) the painting was drawn by a famous painter though he was a child\nC) all of them did not look carefully enough\nD) they examined it very carefully\nCorrect Answer: A",
+    "topic": "No",
+    "category": "general",
+    "difficulty": "easy",
+    "example_id": "high1443.txt"
+  },
+  {
+    "input_text": "generate question about what | category: history | difficulty: medium",
+    "output_text": "Question: What's the title for the passage?\nA) How to study the earth.\nB) The formation of the earth.\nC) A hole in the earth.\nD) Studying the inside of the earth.\nCorrect Answer: D",
+    "topic": "what",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high10316.txt"
+  },
+  {
+    "input_text": "generate question about main | category: history | difficulty: medium",
+    "output_text": "Question: For the main layers of the earth, which one is right?\nA) crust, mantle, core\nB) seabed, crust, mantle\nC) seabed, mantle, core\nD) crust, seabed, core\nCorrect Answer: A",
+    "topic": "main",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high10316.txt"
+  },
+  {
+    "input_text": "generate question about hole | category: history | difficulty: medium",
+    "output_text": "Question: How does the hole come into being?\nA) It's because of a volcano eruption.\nB) It's because of the plates movements\nC) It's because lava rushes up from the mantle\nD) It's not clear from the passage.\nCorrect Answer: D",
+    "topic": "hole",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high10316.txt"
+  },
+  {
+    "input_text": "generate question about hole | category: history | difficulty: medium",
+    "output_text": "Question: By studying the hole, the scientists want to do the following except  _  .\nA) knowing what's below the Earth's surface\nB) getting samples of the exposed mantle\nC) getting the film of the hole\nD) studying the chemistry of the oceans\nCorrect Answer: C",
+    "topic": "hole",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high10316.txt"
+  },
+  {
+    "input_text": "generate question about The | category: history | difficulty: medium",
+    "output_text": "Question: How did the mother first feel when her last child went off to university?\nA) Lonely.\nB) Anxious.\nC) Relieved.\nD) Annoyed.\nCorrect Answer: C",
+    "topic": "The",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high20888.txt"
+  },
+  {
+    "input_text": "generate question about The | category: history | difficulty: medium",
+    "output_text": "Question: What did the empty-nested mother think of her husband?\nA) Skilled\nB) Supportive\nC) Stubborn\nD) Open-minded\nCorrect Answer: B",
+    "topic": "The",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high20888.txt"
+  },
+  {
+    "input_text": "generate question about The | category: history | difficulty: medium",
+    "output_text": "Question: Thanks to the foster daughter, the author  _  .\nA) got rid of her busy work\nB) forgot her other children\nC) found a suitable job\nD) knew what she really wanted\nCorrect Answer: D",
+    "topic": "The",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high20888.txt"
+  },
+  {
+    "input_text": "generate question about The Mayan Indians | category: history | difficulty: medium",
+    "output_text": "Question: The Maya lived better than most people of their times because   _  .\nA) they had skillful workers\nB) they believed in many gods\nC) they knew better about nature\nD) they could measure time correctly\nCorrect Answer: C",
+    "topic": "The Mayan Indians",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high2273.txt"
+  },
+  {
+    "input_text": "generate question about The Mayan Indians | category: history | difficulty: medium",
+    "output_text": "Question: It can be inferred from the passage that   _  .\nA) the calendar was first invented by the ancient Maya\nB) the ancient Mayan cities and temples were well built\nC) the ancient Mayan people led a happy life in the cities\nD) the priests were not highly respected by the ancient Maya\nCorrect Answer: B",
+    "topic": "The Mayan Indians",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high2273.txt"
+  },
+  {
+    "input_text": "generate question about The Mayan Indians | category: history | difficulty: medium",
+    "output_text": "Question: Which of the following would be the best title for this passage?\nA) The Life of the Maya\nB) The Cities of the Maya\nC) The Mystery of the Maya\nD) The Belief of the Maya\nCorrect Answer: C",
+    "topic": "The Mayan Indians",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high2273.txt"
+  },
+  {
+    "input_text": "generate question about Do | category: history | difficulty: medium",
+    "output_text": "Question: According to the text, people with neurotic perfectionism probably   _  .\nA) worry about their health\nB) get great pleasure from their hard work\nC) accept no failure in life\nD) take great pride in doing doll work\nCorrect Answer: C",
+    "topic": "Do",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high23728.txt"
+  },
+  {
+    "input_text": "generate question about Do | category: history | difficulty: medium",
+    "output_text": "Question: The major difference between normal and neurotic perfectionism lies in   _  .\nA) self-confidence .\nB) self-expectation\nC) sense of accomplishment\nD) sense of satisfaction\nCorrect Answer: D",
+    "topic": "Do",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high23728.txt"
+  },
+  {
+    "input_text": "generate question about Do | category: history | difficulty: medium",
+    "output_text": "Question: In the opinion of Dr.Bemie Siegel, the miracle has roots in   _  .\nA) love of our life\nB) chemical changes in our body\nC) hard work .\nD) eagerness for success\nCorrect Answer: A",
+    "topic": "Do",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high23728.txt"
+  },
+  {
+    "input_text": "generate question about You | category: history | difficulty: medium",
+    "output_text": "Question: What is the main idea of this passage?\nA) The importance of \"I love you\"\nB) The meaning of \"I love you\"\nC) The time of saying \"I love you\".\nD) The place of saying \"I love you\"\nCorrect Answer: C",
+    "topic": "You",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high7811.txt"
+  },
+  {
+    "input_text": "generate question about You | category: history | difficulty: medium",
+    "output_text": "Question: In the first sentence the author means that  _  .\nA) it is easy to say \"I love you\"\nB) it is hard to say \"I love you\"\nC) we have many troubles in our life\nD) people usually do not know when to say \"I love you\"\nCorrect Answer: D",
+    "topic": "You",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high7811.txt"
+  },
+  {
+    "input_text": "generate question about You | category: history | difficulty: medium",
+    "output_text": "Question: According to the expert, a good relationship should be   _  .\nA) fair and equal\nB) fair and kind\nC) powerful and equal\nD) confident and fair\nCorrect Answer: A",
+    "topic": "You",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high7811.txt"
+  },
+  {
+    "input_text": "generate question about You | category: history | difficulty: medium",
+    "output_text": "Question: What is the most important for you to consider when somebody say \"I love you\" to you?\nA) The intention.\nB) The place.\nC) The time.\nD) The determination.\nCorrect Answer: A",
+    "topic": "You",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high7811.txt"
+  },
+  {
+    "input_text": "generate question about when | category: history | difficulty: medium",
+    "output_text": "Question: When the author walked through her parents' house, she   _  .\nA) was frightened that she had no idea what she wanted from life\nB) started to think about her own life\nC) realized I should buy a house.\nD) wondered why her parents had settled down early\nCorrect Answer: B",
+    "topic": "when",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high22379.txt"
+  },
+  {
+    "input_text": "generate question about what | category: history | difficulty: medium",
+    "output_text": "Question: What is the main \"generation gap\" between the author and her friends and their parents according to the article?\nA) Their attitude toward high technology.\nB) Their ways of making their way to the top.\nC) Their attitude towards responsibility.\nD) Their ways of gaining experience.\nCorrect Answer: C",
+    "topic": "what",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high22379.txt"
+  },
+  {
+    "input_text": "generate question about with | category: history | difficulty: medium",
+    "output_text": "Question: Which of the following might the author agree with?\nA) It's all right to try more before settling down.\nB) It's better to take adult responsibility earlier.\nC) It involves too much effort to rise vertically.\nD) It's ridiculous to call her generation \"arrogant\".\nCorrect Answer: A",
+    "topic": "with",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high22379.txt"
+  },
+  {
+    "input_text": "generate question about what | category: history | difficulty: medium",
+    "output_text": "Question: What can we conclude from the article?\nA) The author is envious of her parents enjoying a big house at her age.\nB) Growing up in a hi-tech world makes \"Generation Y\" feel insecure about       relationships.\nC) \"Generation Y\" people don't want to grow up and love to be taken care of by their parents.\nD) The author wrote this article so that others would be able to understand her generation better.\nCorrect Answer: D",
+    "topic": "what",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high22379.txt"
+  },
+  {
+    "input_text": "generate question about what | category: history | difficulty: medium",
+    "output_text": "Question: What is the main theme of the article?\nA) The sudden realization of growing up.\nB) A comparison between lifestyles of generations.\nC) Criticisms of the young generation.\nD) The factors that have changed the young generation.\nCorrect Answer: B",
+    "topic": "what",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high22379.txt"
+  },
+  {
+    "input_text": "generate question about Early | category: history | difficulty: medium",
+    "output_text": "Question: The neighbor hardly greeted the writer most probably because   _  .\nA) the writer's cats disturb her neighbor frequently\nB) the writer didn't thank her for calling the firefighters\nC) the writer never apologized to her for her misbehaviors\nD) the writer had an unpleasant experience with the neighbor long ago\nCorrect Answer: D",
+    "topic": "Early",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high4674.txt"
+  },
+  {
+    "input_text": "generate question about Early | category: history | difficulty: medium",
+    "output_text": "Question: What does the author try to tell us?\nA) Don't punish yourself because of others' mistakes.\nB) We should be kind to others, regardless of their behavior.\nC) We must keep a good relationship with our neighbors.\nD) When we make a mistake, we should have the courage to admit it.\nCorrect Answer: B",
+    "topic": "Early",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high4674.txt"
+  },
+  {
+    "input_text": "generate question about November | category: history | difficulty: medium",
+    "output_text": "Question: How was the author admitted to Mrs. Gutzlaff's school?\nA) Through his father's request.\nB) Through his father's friend's help.\nC) Through his own efforts to exams.\nD) Through Mrs. Gutzlaff's influence.\nCorrect Answer: B",
+    "topic": "November",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high14746.txt"
+  },
+  {
+    "input_text": "generate question about November | category: history | difficulty: medium",
+    "output_text": "Question: Why did the author's parents put him into an English school?\nA) It met with Chinese public opinion.\nB) An English school was more influential.\nC) He could become a successful interpreter.\nD) Foreign trade with China was developing fast.\nCorrect Answer: C",
+    "topic": "November",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high14746.txt"
+  },
+  {
+    "input_text": "generate question about November | category: history | difficulty: medium",
+    "output_text": "Question: What did the author think of his parents' decision to put him into an English school?\nA) It was skeptical.\nB) It was wonderful.\nC) It was thoughtful.\nD) It was mysterious.\nCorrect Answer: D",
+    "topic": "November",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high14746.txt"
+  },
+  {
+    "input_text": "generate question about According | category: history | difficulty: medium",
+    "output_text": "Question: When did Albert Mannes decide to do the research?\nA) Long before he shaved his own thinning hair.\nB) When he was looked down upon because of his thinning hair.\nC) When people treated him more respectfully after he shaved his thinning hair.\nD) When he noticed that others began to shave their thinning hair.\nCorrect Answer: C",
+    "topic": "According",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high14807.txt"
+  },
+  {
+    "input_text": "generate question about According | category: history | difficulty: medium",
+    "output_text": "Question: What's the author's attitude toward men's bear heads?\nA) Objective\nB) Negative\nC) Positive\nD) Doubtful\nCorrect Answer: A",
+    "topic": "According",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high14807.txt"
+  },
+  {
+    "input_text": "generate question about The | category: history | difficulty: medium",
+    "output_text": "Question: According to the passage, Ethyl Pyruvate can   _  .\nA) kill the mosquitoes' smelling neurons\nB) cause the mosquitoes to lose their senses of smell\nC) result in the inactiveness of the mosquitoes' receptors\nD) make the mosquitoes uninterested in human breath and skin smell\nCorrect Answer: C",
+    "topic": "The",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high12309.txt"
+  },
+  {
+    "input_text": "generate question about The | category: history | difficulty: medium",
+    "output_text": "Question: Which of the following would be the best title for the passage?\nA) Ethyl Pyruvate--an Insect Behaviour Control Product\nB) Malaria--a Serious Disease Causing 630,000 Deaths\nC) Scientists Find a New Substance to Fight Mosquitoes\nD) A New Generation of DEET Has Been Developed to Kill Mosquitoes\nCorrect Answer: C",
+    "topic": "The",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high12309.txt"
+  },
+  {
+    "input_text": "generate question about The | category: history | difficulty: medium",
+    "output_text": "Question: This passage most probably appears in   _  .\nA) a textbook of medical schools\nB) a collection of doctors' essays\nC) the column of newspaper ads\nD) the health column of a magazine\nCorrect Answer: D",
+    "topic": "The",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high12309.txt"
+  },
+  {
+    "input_text": "generate question about If | category: general | difficulty: medium",
+    "output_text": "Question: If one suffers from Alzheimer's ,_.\nA) he can't do everyday things on his own\nB) he has trouble with his memory\nC) he often forgets things because he is old\nD) he can't move about\nCorrect Answer: B",
+    "topic": "If",
+    "category": "general",
+    "difficulty": "medium",
+    "example_id": "high15327.txt"
+  },
+  {
+    "input_text": "generate question about If | category: general | difficulty: medium",
+    "output_text": "Question: What is ARICEPT ?\nA) A medicine to cure Alzheimer's\nB) A medicine to delay signs of aging .\nC) A medicine to cure brain damage .\nD) A medicine to reduce the symptoms of Alzheimer's .\nCorrect Answer: D",
+    "topic": "If",
+    "category": "general",
+    "difficulty": "medium",
+    "example_id": "high15327.txt"
+  },
+  {
+    "input_text": "generate question about If | category: general | difficulty: medium",
+    "output_text": "Question: One who is taking ARICEPT should go to see a doctor if he_.\nA) feels like a drunken man\nB) feels tired out\nC) has no desire to eat\nD) can't fall asleep\nCorrect Answer: A",
+    "topic": "If",
+    "category": "general",
+    "difficulty": "medium",
+    "example_id": "high15327.txt"
+  },
+  {
+    "input_text": "generate question about Researchers | category: history | difficulty: medium",
+    "output_text": "Question: From the text we know the new technique for powering electronic devices  _  .\nA) can be applied to all electronic devices.\nB) uses radio waves to create power.\nC) has replaced conventional batteries.\nD) produces many poisonous chemicals.\nCorrect Answer: B",
+    "topic": "Researchers",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high9027.txt"
+  },
+  {
+    "input_text": "generate question about Researchers | category: history | difficulty: medium",
+    "output_text": "Question: According to Professor Allen, power harvesting technology  _  .\nA) makes every use of radio waves.\nB) takes power from usual sources.\nC) reduces our dependency on conventional batteries.\nD) aims at huge commercial benefits.\nCorrect Answer: C",
+    "topic": "Researchers",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high9027.txt"
+  },
+  {
+    "input_text": "generate question about Researchers | category: history | difficulty: medium",
+    "output_text": "Question: What can we learn about Professor Allen and his team from the text?\nA) They have made use of radio waves in their daily life.\nB) They have raised a big fund to support their research.\nC) They have gained a patent for their new technology.\nD) They mainly did their research in their spare time.\nCorrect Answer: D",
+    "topic": "Researchers",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high9027.txt"
+  },
+  {
+    "input_text": "generate question about Researchers | category: history | difficulty: medium",
+    "output_text": "Question: What is Professor Carsten Maple's attitude toward the new technique?\nA) Critical.\nB) Favorable.\nC) Disapproving.\nD) Negative.\nCorrect Answer: B",
+    "topic": "Researchers",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high9027.txt"
+  },
+  {
+    "input_text": "generate question about Researchers | category: history | difficulty: medium",
+    "output_text": "Question: What is the text mainly about?\nA) A new technique to create power.\nB) A big problem concerning conventional batteries.\nC) Some special sources of power.\nD) The development of power harvesting.\nCorrect Answer: A",
+    "topic": "Researchers",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high9027.txt"
+  },
+  {
+    "input_text": "generate question about One | category: history | difficulty: medium",
+    "output_text": "Question: The message that the story intends to convey is   _  .\nA) how valuable a mother's advice is to her children.\nB) that lasting memories come from small things\nC) what a wise woman the mother is to her son-in-law\nD) why we should respect our parents and listen to them.\nCorrect Answer: B",
+    "topic": "One",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high12771.txt"
+  },
+  {
+    "input_text": "generate question about America | category: history | difficulty: medium",
+    "output_text": "Question: What is the debate about ?\nA) Lawmakers' rights in New York.\nB) College classes for New York's citizens.\nC) Higher education in New York's prisons.\nD) Punishments given to New York's criminals.\nCorrect Answer: C",
+    "topic": "America",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high13597.txt"
+  },
+  {
+    "input_text": "generate question about America | category: history | difficulty: medium",
+    "output_text": "Question: Cuomo does the calculations to prove  _  .\nA) almost half of prisoners are likely to come back into prison.\nB) college classes for inmates can save taxpayers' money.\nC) the costs of running prisons in the US are on the rise.\nD) it is very difficult to reduce the number of inmates.\nCorrect Answer: B",
+    "topic": "America",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high13597.txt"
+  },
+  {
+    "input_text": "generate question about America | category: history | difficulty: medium",
+    "output_text": "Question: Most of Russell's constituents believe Cuomo's proposal  _  .\nA) is unfair to middle-class families.\nB) will benefit citizens obeying laws.\nC) will be useless for improving prisons.\nD) is based on most taxpayers' feedback.\nCorrect Answer: A",
+    "topic": "America",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high13597.txt"
+  },
+  {
+    "input_text": "generate question about Nature | category: history | difficulty: medium",
+    "output_text": "Question: The National Phenology Network is launched to_.\nA) research how nature makes response to climate change\nB) keep a record of what is happening in nature\nC) make a study of the first frog calls of the spring\nD) judge what plants will die out in the future\nCorrect Answer: A",
+    "topic": "Nature",
+    "category": "history",
+    "difficulty": "medium",
+    "example_id": "high17995.txt"
+  }
+]
